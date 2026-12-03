@@ -1,0 +1,2893 @@
+0 HEAD
+1 SOUR FTW
+2 VERS 7.00
+2 NAME Family Tree Maker for Windows
+2 CORP The Learning Company, Inc., Banner Blue Division
+3 ADDR 39500 Stevenson Pl.  #204
+4 CONT Fremont, CA 95439
+3 PHON (510) 794-6850
+1 DEST FTW
+1 DATE 18 NOV 2026
+1 CHAR ANSI
+1 SUBM @SUBM@
+1 FILE D:\J-drive\Prive\STAMBOOM\FTW\Weidema-nov-2026.GED
+1 GEDC
+2 VERS 5.5
+1 _SCHEMA
+2 INDI
+3 _FA1
+4 LABL Fact 1
+3 _FA2
+4 LABL Fact 2
+3 _FA3
+4 LABL Fact 3
+3 _FA4
+4 LABL Fact 4
+3 _FA5
+4 LABL Fact 5
+3 _FA6
+4 LABL Fact 6
+3 _FA7
+4 LABL Fact 7
+3 _FA8
+4 LABL Fact 8
+3 _FA9
+4 LABL Fact 9
+3 _FA10
+4 LABL Fact 10
+3 _FA11
+4 LABL Fact 11
+3 _FA12
+4 LABL Fact 12
+3 _FA13
+4 LABL Fact 13
+3 _MREL
+4 LABL Relationship to Mother
+3 _FREL
+4 LABL Relationship to Father
+2 FAM
+3 _FA1
+4 LABL Marriage fact
+3 _FA2
+4 LABL Fact 2
+3 _MSTAT
+4 LABL Marriage Beginning Status
+3 _MEND
+4 LABL Marriage Ending Status
+0 @SUBM@ SUBM
+0 @I001@ INDI
+1 NAME Anna /Dongstra/
+1 SEX F
+1 BIRT
+2 DATE 16 OCT 1947
+2 PLAC Wijnjeterp
+1 FAMS @F70@
+1 FAMC @F02@
+0 @I002@ INDI
+1 NAME Geertje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 3 APR 1922
+2 PLAC Wijnjeterp
+1 DEAT
+2 DATE 12 JUN 2014
+2 PLAC Drachten
+1 FAMS @F02@
+1 FAMC @F03@
+0 @I003@ INDI
+1 NAME Oeds (Sierds) /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1880
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 24 DEC 1962
+2 PLAC Donkerbroek
+1 FAMS @F03@
+1 FAMC @F05@
+1 NOTE @NI003@
+0 @NI003@ NOTE
+1 CONC Zie ook "www.wikitree.com/wiki/weidema-8".
+0 @I004@ INDI
+1 NAME Anna /Bouma/
+1 SEX F
+1 BIRT
+2 DATE 2 MAR 1886
+1 DEAT
+2 DATE 5 JUL 1979
+2 PLAC Drachten?
+1 FAMS @F03@
+1 FAMC @F08@
+0 @I005@ INDI
+1 NAME Sierd Oedzes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 16 SEP 1840
+1 DEAT
+2 DATE 30 JUN 1904
+2 PLAC Jubbega Schurega
+1 FAMS @F05@
+1 FAMC @F06@
+1 NOTE @NI005@
+0 @NI005@ NOTE
+1 CONC Sierd had als beoep: Opzichter Venerij
+0 @I006@ INDI
+1 NAME Oeds Popkes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 29 JUL 1802
+2 PLAC Jubbega-Schurega (jubbegaastercompagnie)
+1 DEAT
+2 DATE 19 MAY 1887
+2 PLAC Jubbega Schurega
+1 FAMS @F06@
+1 FAMC @F32@
+0 @I007@ INDI
+1 NAME Johannes /Dongstra/
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 1921
+2 PLAC Laage Duurswoude
+1 DEAT
+2 DATE 3 DEC 2002
+2 PLAC Drachten
+1 FAMS @F02@
+0 @I008@ INDI
+1 NAME Wietske /Dongstra/
+1 SEX F
+1 BIRT
+2 DATE 17 MAY 1952
+2 PLAC Wijnjeterp
+1 FAMS @F04@
+1 FAMC @F02@
+0 @I009@ INDI
+1 NAME Sierd /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 30 NOV 1911
+1 DEAT
+2 DATE 9 MAY 1986
+1 FAMS @F07@
+1 FAMC @F03@
+1 NOTE @NI009@
+0 @NI009@ NOTE
+1 CONC In de overleidensadvertentie stonden als kleinkinderen vermeld:
+1 CONT Janette en Simon
+1 CONT Lammert
+1 CONT Sierd
+1 CONT Anke
+1 CONT Syta
+1 CONT Sierd
+1 CONT Nijnke
+0 @I010@ INDI
+1 NAME Janke /Bergsma/
+1 SEX F
+1 BIRT
+2 DATE 6 OCT 1910
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 20 OCT 1978
+1 FAMS @F07@
+0 @I011@ INDI
+1 NAME Geert /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 25 SEP 1914
+1 DEAT
+2 DATE 15 JUL 1915
+1 FAMC @F03@
+0 @I012@ INDI
+1 NAME Geert /Bouma/
+1 SEX M
+1 DEAT
+2 DATE 19 NOV 1905
+2 PLAC Wijnjeterp
+1 FAMS @F08@
+1 FAMC @F26@
+0 @I013@ INDI
+1 NAME Trijntje Hendriks /van Seyen/
+1 SEX F
+1 DEAT
+2 DATE 14 AUG 1932
+2 PLAC Wijnjeterp
+1 FAMS @F08@
+1 FAMS @F20@
+1 FAMC @F09@
+0 @I014@ INDI
+1 NAME Aafke Wytzes /Smit/
+1 SEX F
+1 BIRT
+2 DATE 15 JUL 1843
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 1 JUN 1886
+2 PLAC Jubbega Schurega
+1 BURI
+2 PLAC Jubbega aan de vaart
+1 FAMS @F05@
+0 @I015@ INDI
+1 NAME Aafke /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 1918
+1 DEAT
+2 DATE 4 AUG 1974
+1 FAMS @F10@
+1 FAMC @F03@
+0 @I016@ INDI
+1 NAME Meindert /van der Mei/
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1902
+2 PLAC Holwerd
+1 DEAT
+2 DATE 3 JAN 1990
+1 FAMS @F01@
+1 FAMS @F10@
+0 @I017@ INDI
+1 NAME Trijntje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 14 JAN 1910
+2 PLAC Wijnjeterp
+1 DEAT
+2 DATE 20 NOV 1993
+2 PLAC Wijnjewald
+1 FAMS @F12@
+1 FAMC @F03@
+0 @I018@ INDI
+1 NAME Lammert /Bouma/
+1 SEX M
+1 BIRT
+2 DATE 5 AUG 1908
+2 PLAC Lippenhuizen
+1 FAMS @F12@
+0 @I019@ INDI
+1 NAME Anna /van der Mei/
+1 SEX F
+1 BIRT
+2 DATE ABT. 10 FEB 1939
+1 FAMS @F13@
+1 FAMC @F10@
+0 @I020@ INDI
+1 NAME Fedderik /van der Mei/
+1 SEX M
+1 BIRT
+2 DATE ABT. 13 FEB 1942
+1 FAMC @F10@
+1 NOTE @NI020@
+0 @NI020@ NOTE
+1 CONC Frederik werd Freddy genoemd. Bleef ongetrouwd en geen kinderen.
+1 CONT Had samen met zijn broer Oeds een boerderij in Wijnjeterp. 
+1 CONT Verzamelde Jetzes platen.
+0 @I021@ INDI
+1 NAME Oeds /van der Mei/
+1 SEX M
+1 FAMS @F14@
+1 FAMC @F10@
+0 @I022@ INDI
+1 NAME Theo /Compaan/
+1 SEX M
+1 FAMS @F13@
+1 NOTE @NI022@
+0 @NI022@ NOTE
+1 CONC Theo werkte in het onderwijs.
+0 @I023@ INDI
+1 NAME Tjitske /Bouma/
+1 SEX F
+1 FAMS @F14@
+0 @I024@ INDI
+1 NAME Jantje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE ABT. 15 JUN 1942
+1 FAMS @F16@
+1 FAMC @F07@
+0 @I025@ INDI
+1 NAME Oeds /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 1 NOV 1944
+2 PLAC Wijnjeterp
+1 FAMS @F36@
+1 FAMC @F07@
+0 @I026@ INDI
+1 NAME Hans /Weidema/
+1 SEX M
+1 FAMS @F15@
+1 FAMC @F07@
+0 @I027@ INDI
+1 NAME Henderiekje /Wigchers/
+1 SEX F
+1 BIRT
+2 DATE 9 JUN 1953
+2 PLAC Sleen
+1 DEAT
+2 DATE 16 SEP 2008
+2 PLAC Beetsterzwaag
+1 FAMS @F15@
+0 @I028@ INDI
+1 NAME Hendrik /Moll/
+1 SEX M
+1 FAMS @F16@
+1 NOTE @NI028@
+0 @NI028@ NOTE
+1 CONC Henk had een garagebedrijf
+0 @I029@ INDI
+1 NAME Kornelis /Bouma/
+1 SEX M
+1 BIRT
+2 DATE SEP 1937
+1 DEAT
+2 DATE 14 JUN 2019
+1 FAMS @F18@
+1 FAMC @F12@
+0 @I030@ INDI
+1 NAME Teetske /Koopmans/
+1 SEX F
+1 BIRT
+2 DATE 7 NOV 1937
+2 PLAC Nij Beets
+1 DEAT
+2 DATE 17 OCT 2022
+2 PLAC Wijnjewoude
+1 FAMS @F18@
+0 @I031@ INDI
+1 NAME Anna /Bouma/
+1 SEX F
+1 BIRT
+2 DATE ABT. 3 AUG 1942
+1 FAMS @F19@
+1 FAMC @F12@
+0 @I032@ INDI
+1 NAME Anne /van der Sluis/
+1 SEX M
+1 FAMS @F19@
+0 @I033@ INDI
+1 NAME Geertje /van der Mei/
+1 SEX F
+1 FAMC @F14@
+0 @I034@ INDI
+1 NAME Fedderik /van der Mei/
+1 SEX M
+1 FAMC @F14@
+0 @I035@ INDI
+1 NAME Meindert /van der Mei/
+1 SEX M
+1 DEAT
+2 DATE 11 APR 1983
+2 PLAC Wijnjeterp
+1 FAMC @F14@
+0 @I036@ INDI
+1 NAME Hendrik /Bouma/
+1 SEX M
+1 BIRT
+2 DATE 30 JUN 1888
+1 FAMS @F21@
+1 FAMC @F08@
+0 @I037@ INDI
+1 NAME Trijntje /Delfsma/
+1 SEX F
+1 FAMS @F21@
+0 @I038@ INDI
+1 NAME Aukje /Bouma/
+1 SEX F
+1 BIRT
+2 DATE 21 JAN 1900
+1 FAMS @F22@
+1 FAMC @F08@
+0 @I039@ INDI
+1 NAME Hendrik /Buitenveld/
+1 SEX M
+1 FAMS @F22@
+0 @I040@ INDI
+1 NAME Sietske /Bouma/
+1 SEX F
+1 BIRT
+2 DATE 25 FEB 1893
+1 FAMS @F23@
+1 FAMC @F08@
+0 @I041@ INDI
+1 NAME Jan /van der Sluis/
+1 SEX M
+1 FAMS @F23@
+0 @I042@ INDI
+1 NAME Beint /Bouma/
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1890
+1 FAMS @F25@
+1 FAMC @F08@
+0 @I043@ INDI
+1 NAME Gerrit /Bouma/
+1 SEX M
+1 BIRT
+2 DATE 5 JUN 1896
+1 FAMS @F24@
+1 FAMC @F08@
+1 NOTE @NI043@
+0 @NI043@ NOTE
+1 CONC Woonde o.a. in ter Apel en in Assen
+0 @I044@ INDI
+1 NAME Grietje /Bergsma/
+1 SEX F
+1 DEAT
+2 DATE 19 JUN 1967
+2 PLAC Gorredijk
+1 FAMS @F24@
+0 @I045@ INDI
+1 NAME Antje /Frizo/
+1 SEX F
+1 FAMS @F25@
+0 @I046@ INDI
+1 NAME Johanna /Bouma/
+1 SEX F
+1 FAMS @F11@
+1 FAMC @F25@
+1 NOTE @NI046@
+0 @NI046@ NOTE
+1 CONC Johanna is de moedervan Kees Bouma (Kees en Hillie)
+0 @I047@ INDI
+1 NAME Trijntje /Bouma/
+1 SEX F
+1 FAMS @F17@
+1 FAMC @F25@
+0 @I048@ INDI
+1 NAME Geert /Bouma/
+1 SEX M
+1 FAMC @F25@
+0 @I049@ INDI
+1 NAME Afke /Bouma/
+1 SEX F
+1 FAMS @F33@
+1 FAMC @F25@
+0 @I050@ INDI
+1 NAME Tamme /Bouma/
+1 SEX M
+1 FAMS @F11@
+0 @I051@ INDI
+1 NAME Barteld /de Vries/
+1 SEX M
+1 FAMS @F17@
+0 @I052@ INDI
+1 NAME Beint Gerrits /Bouma/
+1 SEX M
+1 FAMS @F26@
+0 @I053@ INDI
+1 NAME Antje Geerts /Haisma/
+1 SEX F
+1 FAMS @F26@
+0 @I054@ INDI
+1 NAME Brugt /de Vries/
+1 SEX M
+1 DEAT
+2 DATE 14 SEP 1930
+1 FAMS @F20@
+0 @I055@ INDI
+1 NAME Aaltje Berends /Bloemsma/
+1 SEX F
+1 BIRT
+2 DATE 4 APR 1801
+2 PLAC Compagnie Jubbega Schurega
+1 DEAT
+2 DATE 22 FEB 1892
+2 PLAC Jubbega Schurega
+1 FAMS @F06@
+1 FAMC @F56@
+0 @I056@ INDI
+1 NAME Martzen Oedzes /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 2 MAR 1834
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 18 FEB 1921
+2 PLAC Oudehorne
+1 FAMS @F31@
+1 FAMC @F06@
+0 @I057@ INDI
+1 NAME Trijntje Oedzes /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 29 APR 1825
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 24 JUL 1899
+2 PLAC Hoornsterzwaag
+1 FAMS @F27@
+1 FAMC @F06@
+0 @I058@ INDI
+1 NAME Fetje Oedzes /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 10 JAN 1828
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 18 JAN 1828
+2 PLAC Jubbega Schurega
+1 FAMC @F06@
+0 @I059@ INDI
+1 NAME Berend Oedzes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 28 JAN 1831
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 20 JUN 1905
+2 PLAC Jubbega Schurega
+1 FAMS @F29@
+1 FAMC @F06@
+0 @I060@ INDI
+1 NAME Ruurd Oedzes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 6 AUG 1837
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 2 OCT 1890
+2 PLAC Hoornsterzwaag
+1 BURI
+2 PLAC Jubbega aan de vaart
+1 FAMS @F28@
+1 FAMC @F06@
+0 @I061@ INDI
+1 NAME Sytze Annes /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 30 JUL 1825
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 16 JUN 1903
+2 PLAC Hoornsterzwaag
+1 FAMS @F27@
+0 @I062@ INDI
+1 NAME Gepke Ruurds /van der Made/
+1 SEX F
+1 BIRT
+2 DATE 5 OCT 1833
+2 PLAC Jubbega aan de vaart
+1 DEAT
+2 DATE 1 JAN 1912
+2 PLAC Heerenveen
+1 FAMS @F28@
+1 FAMC @F40@
+0 @I063@ INDI
+1 NAME Geertje Wiebes /van Seyen/
+1 SEX F
+1 BIRT
+2 DATE 25 DEC 1840
+2 PLAC Lippenhuizen
+1 DEAT
+2 DATE 13 OCT 1929
+1 FAMS @F29@
+1 FAMC @F55@
+0 @I064@ INDI
+1 NAME Popke Oedzes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 9 OCT 1823
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 10 DEC 1909
+2 PLAC Hoornsterzwaag
+1 FAMS @F30@
+1 FAMC @F06@
+0 @I065@ INDI
+1 NAME Trijntje Sytzes /de Vos/
+1 SEX F
+1 BIRT
+2 DATE 25 OCT 1819
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 17 JAN 1890
+2 PLAC Hoornsterzwaag
+1 FAMS @F30@
+0 @I066@ INDI
+1 NAME Wiebe /van der Wijk/
+1 SEX M
+1 BIRT
+2 DATE 9 APR 1838
+2 PLAC Kortezwaag
+1 DEAT
+2 DATE 17 JAN 1901
+2 PLAC Jubbega Schurega
+1 FAMS @F31@
+0 @I067@ INDI
+1 NAME Popke Sierds /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 1775
+1 DEAT
+2 DATE 31 MAR 1862
+2 PLAC Jubbega Schuringa
+1 FAMS @F32@
+1 FAMC @F38@
+0 @I068@ INDI
+1 NAME Tettje /Oedzes/
+1 SEX F
+1 BIRT
+2 DATE 1777
+2 PLAC Haulerwijk
+1 DEAT
+2 DATE 11 AUG 1862
+2 PLAC Jubbega Schurega
+1 FAMS @F32@
+0 @I069@ INDI
+1 NAME Wiebe /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 15 DEC 1880
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 5 OCT 1977
+2 PLAC Gorredijk
+1 FAMS @F47@
+1 FAMS @F54@
+1 FAMC @F29@
+0 @I070@ INDI
+1 NAME Aaltje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 9 APR 1864
+1 DEAT
+2 DATE 1 OCT 1943
+1 FAMS @F53@
+1 FAMC @F29@
+0 @I071@ INDI
+1 NAME Hiltje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 20 AUG 1868
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 10 MAR 1956
+2 PLAC Jubbega Schurega
+1 FAMS @F48@
+1 FAMC @F29@
+0 @I072@ INDI
+1 NAME Popkje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 9 OCT 1883
+1 DEAT
+2 DATE 12 JAN 1932
+1 FAMS @F49@
+1 FAMC @F29@
+0 @I073@ INDI
+1 NAME Trijntje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 24 NOV 1873
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 17 APR 1952
+2 PLAC Jubbega Schurega
+1 FAMS @F51@
+1 FAMC @F29@
+0 @I074@ INDI
+1 NAME Martje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 30 NOV 1878
+1 DEAT
+2 DATE 12 JAN 1967
+2 PLAC Jubbega Schurega
+1 FAMS @F52@
+1 FAMC @F29@
+0 @I075@ INDI
+1 NAME Trijntje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 11 OCT 1871
+1 DEAT
+2 DATE 2 SEP 1872
+1 FAMC @F29@
+0 @I076@ INDI
+1 NAME Jeep /Koopstra/
+1 SEX M
+1 FAMS @F33@
+0 @I077@ INDI
+1 NAME Afke /Compaan/
+1 SEX F
+1 FAMC @F13@
+0 @I078@ INDI
+1 NAME Klaas /Compaan/
+1 SEX M
+1 FAMC @F13@
+0 @I079@ INDI
+1 NAME Aafke /van der Mei/
+1 SEX F
+1 FAMC @F14@
+0 @I080@ INDI
+1 NAME Antje /Sierds/
+1 SEX F
+1 BIRT
+2 DATE 5 FEB 1764
+2 PLAC Compagnie
+1 DEAT
+2 DATE 21 JAN 1848
+2 PLAC Jubbega aan de vaart
+1 FAMS @F63@
+1 FAMC @F38@
+0 @I081@ INDI
+1 NAME /Sierd/
+1 SEX F
+1 FAMC @F34@
+0 @I082@ INDI
+1 NAME /Tineke/
+1 SEX F
+1 FAMC @F34@
+0 @I083@ INDI
+1 NAME Sierd /Weidema/
+1 SEX M
+1 FAMC @F36@
+0 @I084@ INDI
+1 NAME Tineke /Weidema/
+1 SEX F
+1 FAMC @F36@
+0 @I085@ INDI
+1 NAME Nynke /Weidema/
+1 SEX F
+1 FAMS @F74@
+1 FAMC @F15@
+0 @I086@ INDI
+1 NAME Sierd /Weidema/
+1 SEX M
+1 FAMS @F73@
+1 FAMC @F15@
+0 @I087@ INDI
+1 NAME Janke /Moll/
+1 SEX F
+1 BIRT
+2 DATE ABT. 1 MAY 1963
+1 FAMC @F16@
+0 @I088@ INDI
+1 NAME Lammert /Moll/
+1 SEX M
+1 FAMC @F16@
+0 @I089@ INDI
+1 NAME Sierd /Moll/
+1 SEX M
+1 FAMC @F16@
+0 @I090@ INDI
+1 NAME Anke /Moll/
+1 SEX F
+1 FAMC @F16@
+0 @I091@ INDI
+1 NAME Syta /Moll/
+1 SEX F
+1 FAMC @F16@
+0 @I092@ INDI
+1 NAME Geelke /Boonstra/
+1 SEX F
+1 DEAT
+2 DATE 28 FEB 1931
+2 PLAC Wijnjeterp
+1 FAMS @F01@
+0 @I093@ INDI
+1 NAME Sierd Popkes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1805
+1 DEAT
+2 DATE 7 MAY 1872
+2 PLAC Hoornsterzwaag
+1 FAMS @F37@
+1 FAMC @F32@
+0 @I094@ INDI
+1 NAME Grietje Abrahams /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1795
+1 DEAT
+2 DATE 18 JAN 1871
+2 PLAC Jubbega Schurega
+1 FAMS @F37@
+1 FAMC @F71@
+0 @I095@ INDI
+1 NAME Sierd /Alles/
+1 SEX M
+1 FAMS @F38@
+0 @I096@ INDI
+1 NAME Jeltje /Popkes/
+1 SEX F
+1 BIRT
+2 DATE ABT. 1732
+1 DEAT
+2 DATE 25 OCT 1825
+2 PLAC Jubbega Schurega
+1 FAMS @F38@
+0 @I097@ INDI
+1 NAME Aaltje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 26 NOV 1857
+1 DEAT
+2 DATE 20 APR 1908
+2 PLAC Hoornsterzwaag
+1 FAMS @F39@
+1 FAMC @F30@
+0 @I098@ INDI
+1 NAME Aaltje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1856
+1 DEAT
+2 DATE 3 FEB 1856
+2 PLAC Jubbega Schurega
+1 FAMC @F30@
+0 @I099@ INDI
+1 NAME Arent /Eyer/
+1 SEX M
+1 DEAT
+2 DATE 11 APR 1934
+2 PLAC Hoornsterzwaag
+1 FAMS @F39@
+0 @I100@ INDI
+1 NAME Siebrigje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 9 AUG 1858
+1 DEAT
+2 DATE 15 JUL 1944
+1 FAMC @F27@
+0 @I101@ INDI
+1 NAME Sybrigje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 11 JUN 1856
+1 DEAT
+2 DATE 29 JUN 1857
+2 PLAC Hoornsterzwaag
+1 FAMC @F27@
+0 @I102@ INDI
+1 NAME Anne /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 3 SEP 1864
+1 DEAT
+2 DATE 23 APR 1871
+2 PLAC Hoornsterzwaag
+1 FAMC @F27@
+0 @I103@ INDI
+1 NAME Albert /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 5 JUL 1867
+1 FAMC @F27@
+0 @I104@ INDI
+1 NAME Aaltje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 14 DEC 1862
+1 DEAT
+2 DATE 27 DEC 1950
+2 PLAC Hoornsterzwaag
+1 FAMC @F27@
+0 @I105@ INDI
+1 NAME Tetje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1869
+1 FAMC @F27@
+0 @I106@ INDI
+1 NAME Oeds /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 29 APR 1860
+1 FAMC @F27@
+0 @I107@ INDI
+1 NAME Aaltje /van der Wijk/
+1 SEX F
+1 BIRT
+2 DATE 28 JUL 1871
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 28 JAN 1961
+2 PLAC Bovenknijpe
+1 FAMC @F31@
+0 @I108@ INDI
+1 NAME Elske /van der Wijk/
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1873
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 28 NOV 1958
+2 PLAC Benedenknijpe
+1 FAMC @F31@
+0 @I109@ INDI
+1 NAME Gurbe /van der Wijk/
+1 SEX M
+1 BIRT
+2 DATE 25 JUN 1875
+1 DEAT
+2 DATE 29 MAR 1877
+2 PLAC Jubbega Schurega
+1 FAMC @F31@
+0 @I110@ INDI
+1 NAME Gurbe /van der Wijk/
+1 SEX M
+1 BIRT
+2 DATE 3 JUL 1877
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 14 SEP 1967
+2 PLAC Gorredijk Kortezwaag
+1 FAMC @F31@
+0 @I111@ INDI
+1 NAME Afke /van der Wijk/
+1 SEX F
+1 BIRT
+2 DATE 13 FEB 1870
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 12 JAN 1948
+1 FAMC @F31@
+0 @I112@ INDI
+1 NAME Antje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 27 APR 1866
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 7 APR 1947
+2 PLAC Appelscha
+1 FAMS @F46@
+1 FAMS @F43@
+1 FAMS @F44@
+1 FAMC @F28@
+0 @I113@ INDI
+1 NAME Aaltje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 30 MAR 1863
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 18 AUG 1942
+2 PLAC Jubbega Schurega
+1 FAMS @F45@
+1 FAMC @F28@
+0 @I114@ INDI
+1 NAME Oeds /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 28 OCT 1868
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 24 JAN 1937
+2 PLAC Nieuwer-Amstel
+1 FAMS @F57@
+1 FAMC @F28@
+0 @I115@ INDI
+1 NAME Seye /Nolles/
+1 SEX M
+1 BIRT
+2 PLAC Donkerbroek
+1 DEAT
+2 DATE 18 NOV 1902
+2 PLAC Jubbega Schurega
+1 FAMS @F43@
+0 @I116@ INDI
+1 NAME Pieter /Betten/
+1 SEX M
+1 FAMS @F44@
+0 @I117@ INDI
+1 NAME Oebele /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1861
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 6 MAR 1944
+2 PLAC Jubbega Schurega
+1 FAMS @F45@
+0 @I118@ INDI
+1 NAME Harmen /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 27 SEP 1865
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 27 JAN 1899
+2 PLAC Jubbega Schurega
+1 FAMS @F46@
+0 @I119@ INDI
+1 NAME Baukje /Grupstra/
+1 SEX F
+1 BIRT
+2 DATE 29 APR 1885
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 25 MAY 1926
+2 PLAC Nieuwolda
+1 FAMS @F47@
+0 @I120@ INDI
+1 NAME Hendrikje /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1876
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 8 APR 1966
+2 PLAC Leeuwarden
+1 FAMS @F50@
+1 FAMC @F29@
+0 @I121@ INDI
+1 NAME Marten /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 16 JUL 1868
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 28 JUL 1958
+2 PLAC Jubbega Schurega
+1 FAMS @F48@
+1 FAMC @F68@
+0 @I122@ INDI
+1 NAME Hendrik /Kuyper/
+1 SEX M
+1 BIRT
+2 DATE 18 DEC 1880
+2 PLAC Rosterhaule
+1 FAMS @F49@
+1 FAMC @F67@
+0 @I123@ INDI
+1 NAME Hjerke /Bos/
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1872
+2 PLAC Jubbega Schurega
+1 FAMS @F50@
+1 FAMC @F69@
+0 @I124@ INDI
+1 NAME Harmen /Blaauw/
+1 SEX M
+1 DEAT
+2 DATE 29 DEC 1962
+2 PLAC Jubbega Schurega
+1 FAMS @F51@
+0 @I125@ INDI
+1 NAME Sytse /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 1877
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 29 JAN 1951
+2 PLAC Jubbega Schurega
+1 FAMS @F52@
+0 @I126@ INDI
+1 NAME Auke /Klijnstra/
+1 SEX M
+1 BIRT
+2 DATE 26 JUN 1856
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 5 SEP 1935
+2 PLAC Hoornsterzwaag
+1 FAMS @F53@
+0 @I127@ INDI
+1 NAME Dina /Posthumus/
+1 SEX F
+1 BIRT
+2 DATE 16 NOV 1880
+2 PLAC Ureterp
+1 DEAT
+2 DATE 7 AUG 1963
+2 PLAC Gorredijk
+1 FAMS @F54@
+0 @I128@ INDI
+1 NAME Berend /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 19 JUN 1920
+1 DEAT
+2 DATE 3 APR 2002
+1 FAMS @F65@
+1 FAMC @F47@
+0 @I129@ INDI
+1 NAME Hendrik Harmens /van Seyen/
+1 SEX M
+1 FAMS @F09@
+0 @I130@ INDI
+1 NAME Sytske Binnes /Binsma/
+1 SEX F
+1 FAMS @F09@
+0 @I131@ INDI
+1 NAME Wiebe Sijtzes /van Seyen/
+1 SEX M
+1 FAMS @F55@
+0 @I132@ INDI
+1 NAME Baukjen Popkes /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 24 FEB 1799
+1 FAMC @F32@
+0 @I133@ INDI
+1 NAME Sierd Popkes /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 6 APR 1800
+1 FAMC @F32@
+0 @I134@ INDI
+1 NAME Berend Meles /Bloemsma/
+1 SEX M
+1 FAMS @F56@
+0 @I135@ INDI
+1 NAME Trijntje /Jurjen/
+1 SEX F
+1 FAMS @F56@
+0 @I136@ INDI
+1 NAME Maria /Kors/
+1 SEX F
+1 BIRT
+2 DATE 6 JUL 1874
+2 PLAC Haarlem
+1 DEAT
+2 DATE 18 APR 1958
+2 PLAC Heilo
+1 FAMS @F57@
+0 @I137@ INDI
+1 NAME Alida Catherina /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 7 MAR 1900
+2 PLAC Amsterdam
+1 FAMS @F58@
+1 FAMC @F57@
+0 @I138@ INDI
+1 NAME Wilhelmus Cornelis /Bakker/
+1 SEX M
+1 BIRT
+2 PLAC Amsterdam?
+1 FAMS @F58@
+0 @I139@ INDI
+1 NAME Brand /Klijnstra/
+1 SEX M
+1 BIRT
+2 DATE 9 JUN 1885
+1 FAMC @F53@
+0 @I140@ INDI
+1 NAME Geertje /Klijnstra/
+1 SEX F
+1 BIRT
+2 DATE 26 APR 1887
+1 DEAT
+2 DATE 18 OCT 1889
+2 PLAC Hoornsterzwaag
+1 FAMC @F53@
+0 @I141@ INDI
+1 NAME Berend /Klijnstra/
+1 SEX M
+1 BIRT
+2 DATE 4 DEC 1888
+2 PLAC Hoornsterzwaag
+1 DEAT
+2 DATE 15 JUL 1971
+2 PLAC Oosterwolde
+1 FAMC @F53@
+0 @I142@ INDI
+1 NAME Geertje /Klijnstra/
+1 SEX F
+1 BIRT
+2 DATE 31 DEC 1891
+1 FAMC @F53@
+0 @I143@ INDI
+1 NAME Wiebe /Klijnstra/
+1 SEX M
+1 BIRT
+2 DATE 16 JUL 1900
+1 FAMC @F53@
+0 @I144@ INDI
+1 NAME Geertruida Maria /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 28 APR 1896
+2 PLAC Haarlem
+1 DEAT
+2 DATE 3 JAN 1983
+2 PLAC Amsterdam
+1 FAMS @F62@
+1 FAMC @F57@
+0 @I145@ INDI
+1 NAME Helena Christina /Weidema/
+1 SEX F
+1 BIRT
+2 DATE 15 OCT 1897
+2 PLAC Haarlem
+1 DEAT
+2 DATE 13 MAR 1971
+2 PLAC Soerendonk
+1 FAMS @F61@
+1 FAMC @F57@
+0 @I146@ INDI
+1 NAME Nicolaas Marie /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1907
+2 PLAC Amsterdam
+1 FAMS @F59@
+1 FAMC @F57@
+0 @I147@ INDI
+1 NAME Geertruida Maria /van Setten/
+1 SEX F
+1 DEAT
+2 DATE 6 JUL 1968
+1 FAMS @F59@
+0 @I148@ INDI
+1 NAME Rudolph Cornelis /Weidema/
+1 SEX M
+1 BIRT
+2 DATE 12 JAN 1904
+1 FAMS @F60@
+1 FAMC @F57@
+0 @I149@ INDI
+1 NAME Clasina Wilhelmina /Terlage/
+1 SEX F
+1 FAMS @F60@
+0 @I150@ INDI
+1 NAME Gerardus Matheus /Terlage/
+1 SEX M
+1 FAMS @F61@
+0 @I151@ INDI
+1 NAME Henderikus /Eijssens/
+1 SEX M
+1 FAMS @F62@
+1 NOTE @NI151@
+0 @NI151@ NOTE
+1 CONC Henderikus Eijssens, geboren te Groningen, 21 jaar oud, kleermaker van 
+1 CONC beroep
+0 @I152@ INDI
+1 NAME Auckjen /Hannema/
+1 SEX F
+1 FAMS @F36@
+0 @I153@ INDI
+1 NAME Gerrit Tjalkes /Jonker/
+1 SEX M
+1 FAMS @F63@
+0 @I154@ INDI
+1 NAME Jitske /van Seyen/
+1 SEX F
+1 FAMS @F64@
+1 FAMC @F09@
+0 @I155@ INDI
+1 NAME Durk /Schroor/
+1 SEX M
+1 FAMS @F64@
+0 @I156@ INDI
+1 NAME Ruurd Hendriks /van der Made/
+1 SEX M
+1 FAMS @F40@
+0 @I157@ INDI
+1 NAME Antje Arjens /Bloemsma/
+1 SEX F
+1 FAMS @F40@
+0 @I158@ INDI
+1 NAME Cornelia /van der Bij/
+1 SEX F
+1 DEAT
+2 DATE 25 OCT 2010
+1 FAMS @F65@
+0 @I159@ INDI
+1 NAME Baukje /Weidema/
+1 SEX F
+1 FAMC @F65@
+0 @I160@ INDI
+1 NAME Tineke /Weidema/
+1 SEX F
+1 FAMC @F65@
+0 @I161@ INDI
+1 NAME Abraham Tjietzes /de Jong/
+1 SEX M
+1 DEAT
+2 DATE 2 APR 1842
+1 FAMS @F71@
+0 @I162@ INDI
+1 NAME Pietje Antje /Piersma/
+1 SEX F
+1 BIRT
+2 DATE 3 JUN 1933
+2 PLAC Gorredijk
+1 DEAT
+2 DATE 22 DEC 2020
+2 PLAC Zwolle
+1 FAMS @F66@
+0 @I163@ INDI
+1 NAME Harry /Weidema/
+1 SEX M
+1 FAMC @F66@
+0 @I164@ INDI
+1 NAME Ineke /Weidema/
+1 SEX F
+1 FAMC @F66@
+0 @I165@ INDI
+1 NAME Anne /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 10 JUN 1907
+1 FAMC @F45@
+0 @I166@ INDI
+1 NAME Sjouke /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 9 APR 1902
+1 FAMC @F45@
+0 @I167@ INDI
+1 NAME Oebele /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1897
+1 FAMC @F45@
+0 @I168@ INDI
+1 NAME Gepke /van der Meer/
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1899
+1 FAMC @F45@
+0 @I169@ INDI
+1 NAME Ruurd /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 12 JUL 1887
+1 FAMC @F45@
+0 @I170@ INDI
+1 NAME Philippus /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 11 SEP 1895
+1 FAMC @F45@
+0 @I171@ INDI
+1 NAME Oeds /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 1 NOV 1892
+1 FAMC @F45@
+0 @I172@ INDI
+1 NAME Jan /van der Meer/
+1 SEX M
+1 BIRT
+2 DATE 26 MAR 1885
+1 FAMC @F45@
+0 @I173@ INDI
+1 NAME Antje /van der Meer/
+1 SEX F
+1 BIRT
+2 DATE 9 APR 1902
+1 FAMC @F45@
+0 @I174@ INDI
+1 NAME Elisabeth /van der Meer/
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1889
+1 FAMC @F45@
+0 @I175@ INDI
+1 NAME Otto /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 11 MAY 1897
+1 FAMC @F46@
+0 @I176@ INDI
+1 NAME Oeds /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 30 MAR 1895
+1 FAMC @F46@
+0 @I177@ INDI
+1 NAME Dutje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 1 OCT 1888
+1 DEAT
+2 DATE 13 MAY 1892
+1 FAMC @F46@
+0 @I178@ INDI
+1 NAME Lieuwe /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1892
+1 FAMC @F46@
+0 @I179@ INDI
+1 NAME Ruurd /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 30 JUL 1890
+1 DEAT
+2 DATE 14 JUL 1942
+2 PLAC Assen
+1 FAMC @F46@
+0 @I180@ INDI
+1 NAME Berend /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 25 AUG 1904
+1 FAMC @F51@
+0 @I181@ INDI
+1 NAME Immigje /Eyer/
+1 SEX F
+1 BIRT
+2 DATE 19 SEP 1889
+1 DEAT
+2 DATE 16 MAR 1951
+1 FAMC @F39@
+0 @I182@ INDI
+1 NAME Roel /Eyer/
+1 SEX M
+1 BIRT
+2 DATE 28 JUL 1895
+1 DEAT
+2 DATE 24 MAY 1958
+2 PLAC Jubbega Schurega
+1 FAMC @F39@
+0 @I183@ INDI
+1 NAME Trinus /Eyer/
+1 SEX M
+1 BIRT
+2 DATE 14 MAY 1892
+1 FAMC @F39@
+0 @I184@ INDI
+1 NAME Molle /Eyer/
+1 SEX M
+1 BIRT
+2 DATE 1 DEC 1886
+1 DEAT
+2 DATE 2 JUL 1953
+2 PLAC Jubbega Schurega
+1 FAMC @F39@
+0 @I185@ INDI
+1 NAME Korneliske /Blaauw/
+1 SEX F
+1 BIRT
+2 DATE 3 NOV 1913
+1 FAMC @F51@
+0 @I186@ INDI
+1 NAME Popke /Eyer/
+1 SEX M
+1 BIRT
+2 DATE 9 JUN 1884
+1 FAMC @F39@
+0 @I187@ INDI
+1 NAME Antoon /Eyer/
+1 SEX M
+1 BIRT
+2 DATE 14 SEP 1899
+1 DEAT
+2 DATE 29 MAY 1926
+1 FAMC @F39@
+0 @I188@ INDI
+1 NAME Korneliske /Blaauw/
+1 SEX F
+1 BIRT
+2 DATE 12 JUL 1897
+1 DEAT
+2 DATE 2 FEB 1904
+1 FAMC @F51@
+0 @I189@ INDI
+1 NAME Jan /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 8 JUN 1900
+1 DEAT
+2 DATE 30 JAN 1904
+2 PLAC Hoornsterzwaag
+1 FAMC @F51@
+0 @I190@ INDI
+1 NAME Berend /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 28 SEP 1898
+1 DEAT
+2 DATE 3 FEB 1904
+2 PLAC Hoornsterzwaag
+1 FAMC @F51@
+0 @I191@ INDI
+1 NAME Korneliske /Blaauw/
+1 SEX F
+1 BIRT
+2 DATE 19 JAN 1890
+2 PLAC Jubbega Schurega
+1 FAMC @F48@
+0 @I192@ INDI
+1 NAME Sjoerd /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 28 NOV 1903
+1 FAMC @F48@
+0 @I193@ INDI
+1 NAME Jan /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 3 APR 1896
+1 FAMC @F48@
+0 @I194@ INDI
+1 NAME Geertje /Blaauw/
+1 SEX F
+1 BIRT
+2 DATE 21 OCT 1891
+1 FAMC @F48@
+0 @I195@ INDI
+1 NAME Berend /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 11 JUL 1898
+1 FAMC @F48@
+0 @I196@ INDI
+1 NAME Jan /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 10 SEP 1893
+1 DEAT
+2 DATE 10 APR 1895
+1 FAMC @F48@
+0 @I197@ INDI
+1 NAME Harm /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 28 SEP 1900
+1 FAMC @F48@
+0 @I198@ INDI
+1 NAME Barteld /Bos/
+1 SEX M
+1 BIRT
+2 DATE 3 SEP 1903
+1 FAMC @F50@
+0 @I199@ INDI
+1 NAME Geertje /Bos/
+1 SEX F
+1 BIRT
+2 DATE 13 MAR 1905
+1 FAMC @F50@
+0 @I200@ INDI
+1 NAME Berend /Bos/
+1 SEX M
+1 BIRT
+2 DATE 22 APR 1908
+1 DEAT
+2 DATE 17 JUL 1908
+2 PLAC Jubbega Schurega
+1 FAMC @F50@
+0 @I201@ INDI
+1 NAME Anna /Bos/
+1 SEX F
+1 BIRT
+2 DATE 18 MAY 1909
+1 DEAT
+2 DATE 10 JAN 1910
+1 FAMC @F50@
+0 @I202@ INDI
+1 NAME Antje /Bos/
+1 SEX F
+1 BIRT
+2 DATE 1 OCT 1910
+1 FAMC @F50@
+0 @I203@ INDI
+1 NAME Maria /Bos/
+1 SEX F
+1 BIRT
+2 DATE 26 SEP 1911
+1 DEAT
+2 DATE 14 APR 1912
+1 FAMC @F50@
+0 @I204@ INDI
+1 NAME Berend /Bos/
+1 SEX M
+1 BIRT
+2 DATE 26 SEP 1911
+1 DEAT
+2 DATE 6 OCT 1911
+1 FAMC @F50@
+0 @I205@ INDI
+1 NAME Berend /Bos/
+1 SEX M
+1 BIRT
+2 DATE 7 JUL 1914
+1 FAMC @F50@
+0 @I206@ INDI
+1 NAME Marten /Klijnstra/
+1 SEX M
+1 BIRT
+2 DATE 27 JUL 1904
+1 DEAT
+2 DATE 24 SEP 1950
+2 PLAC Lippenhuizen
+1 FAMC @F53@
+0 @I207@ INDI
+1 NAME Hiltje /Klijnstra/
+1 SEX F
+1 BIRT
+2 DATE 18 JUL 1907
+1 FAMC @F53@
+0 @I208@ INDI
+1 NAME Trijntje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 25 JAN 1904
+1 FAMC @F52@
+0 @I209@ INDI
+1 NAME Berend /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 5 APR 1906
+1 FAMC @F52@
+0 @I210@ INDI
+1 NAME Frederik /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1907
+1 FAMC @F52@
+0 @I211@ INDI
+1 NAME Geertje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 21 APR 1909
+1 FAMC @F52@
+0 @I212@ INDI
+1 NAME Janke /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 20 JUN 1911
+1 FAMC @F52@
+0 @I213@ INDI
+1 NAME Aaltje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 28 DEC 1912
+1 FAMC @F52@
+0 @I214@ INDI
+1 NAME Aebeltje /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 27 SEP 1915
+1 FAMC @F52@
+0 @I215@ INDI
+1 NAME Geertje /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1908
+1 DEAT
+2 DATE 28 DEC 1909
+2 PLAC Jubbega Schurega
+1 FAMC @F49@
+0 @I216@ INDI
+1 NAME Johannes /Kuyper/
+1 SEX M
+1 BIRT
+2 DATE 27 SEP 1909
+1 FAMC @F49@
+0 @I217@ INDI
+1 NAME Geertje /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE 1 NOV 1910
+1 FAMC @F49@
+0 @I218@ INDI
+1 NAME Berend /Kuyper/
+1 SEX M
+1 BIRT
+2 DATE 7 FEB 1912
+1 FAMC @F49@
+0 @I219@ INDI
+1 NAME Renske /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE 14 NOV 1917
+2 PLAC Jubbega Schurega
+1 DEAT
+2 DATE 13 JUL 1918
+2 PLAC Jubbega Schurega
+1 FAMC @F49@
+0 @I220@ INDI
+1 NAME Trijntje /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE ABT. NOV 1929
+2 PLAC Groningen
+1 DEAT
+2 DATE 1 APR 1930
+2 PLAC Nijeberkoop
+1 FAMC @F49@
+0 @I221@ INDI
+1 NAME Johannes /Kuyper/
+1 SEX M
+1 FAMS @F67@
+0 @I222@ INDI
+1 NAME Rinske /Eyer/
+1 SEX F
+1 FAMS @F67@
+0 @I223@ INDI
+1 NAME Molle /Kuyper/
+1 SEX M
+1 BIRT
+2 DATE 8 JUN 1883
+1 FAMC @F67@
+0 @I224@ INDI
+1 NAME Trijntje /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1897
+1 FAMC @F67@
+0 @I225@ INDI
+1 NAME Jan /Kuyper/
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1888
+1 FAMC @F67@
+0 @I226@ INDI
+1 NAME Imke /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE 28 APR 1895
+1 FAMC @F67@
+0 @I227@ INDI
+1 NAME Catharinus /Kuyper/
+1 SEX M
+1 BIRT
+2 DATE 25 NOV 1892
+1 FAMC @F67@
+0 @I228@ INDI
+1 NAME Jan Martens /Blaauw/
+1 SEX M
+1 FAMS @F68@
+0 @I229@ INDI
+1 NAME Korneliske Harmens /van der Wal/
+1 SEX F
+1 FAMS @F68@
+0 @I230@ INDI
+1 NAME Sjoerdtje /Blaauw/
+1 SEX F
+1 BIRT
+2 DATE 16 SEP 1860
+1 FAMC @F68@
+0 @I231@ INDI
+1 NAME Yntze /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 1 NOV 1875
+1 DEAT
+2 DATE 22 MAR 1958
+2 PLAC Jubbega Schurega
+1 FAMC @F68@
+0 @I232@ INDI
+1 NAME Marten /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 19 MAR 1865
+1 DEAT
+2 DATE 7 APR 1866
+2 PLAC Jubbega Schurega
+1 FAMC @F68@
+0 @I233@ INDI
+1 NAME Harmen /Blaauw/
+1 SEX M
+1 BIRT
+2 DATE 23 AUG 1862
+1 DEAT
+2 DATE 9 NOV 1871
+2 PLAC Jubbega Schurega
+1 FAMC @F68@
+0 @I234@ INDI
+1 NAME Harmen /Blaauw/
+1 SEX F
+1 BIRT
+2 DATE 29 JUL 1872
+1 DEAT
+2 DATE 29 DEC 1962
+1 FAMC @F68@
+0 @I235@ INDI
+1 NAME Barteld Roels /Bos/
+1 SEX M
+1 FAMS @F69@
+0 @I236@ INDI
+1 NAME Hiltje Hjerkes /van der Bij/
+1 SEX F
+1 FAMS @F69@
+0 @I237@ INDI
+1 NAME Catherinus /Bos/
+1 SEX M
+1 BIRT
+2 DATE 11 SEP 1877
+1 FAMC @F69@
+0 @I238@ INDI
+1 NAME Roelofke /Bos/
+1 SEX F
+1 BIRT
+2 DATE 20 NOV 1880
+1 FAMC @F69@
+0 @I239@ INDI
+1 NAME Marijke /Bos/
+1 SEX F
+1 BIRT
+2 DATE 4 NOV 1869
+1 FAMC @F69@
+0 @I240@ INDI
+1 NAME Mindert /van der Iest/
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1948
+2 PLAC Boornbergum
+1 DEAT
+2 DATE 11 FEB 2023
+1 FAMS @F04@
+0 @I241@ INDI
+1 NAME Andries /Ruiter/
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1946
+2 PLAC Westerbork
+1 FAMS @F70@
+0 @I242@ INDI
+1 NAME Willem /Weidema/
+1 SEX M
+1 DEAT
+2 DATE 28 DEC 2002
+1 FAMS @F75@
+1 FAMC @F54@
+0 @I243@ INDI
+1 NAME Sytske /Annes/
+1 SEX F
+1 FAMS @F71@
+0 @I244@ INDI
+1 NAME Jan Abrahams /de Jong/
+1 SEX M
+1 DEAT
+2 DATE 2 APR 1842
+1 FAMS @F72@
+1 FAMC @F71@
+0 @I245@ INDI
+1 NAME Anne Abrahams /de Jong/
+1 SEX M
+1 BIRT
+2 DATE 16 DEC 1788
+1 FAMC @F71@
+1 NOTE @NI245@
+0 @NI245@ NOTE
+1 CONC Bijzonderheden:
+1 CONT Jong, Anne Abrahams de, geb. Jubbega 16.12.1788 zoon van Abraham Tjietses 
+1 CONC de Jong en Sytske Annes loteling lichting 1808 mairie Mildam; 08.05.1811 
+1 CONC fuselier reserve-compagnie; 14.07.1813 vertrokken naar het 96e regt. inf. 
+1 CONC 2e bat., 3e comp. te Mayence; wordt in november 1813 vermist, zijn 
+1 CONC laatste bericht was van 15.09.1813 uit Leipzig Bronnen: nr. 115 op de 
+1 CONC lijst vermisten toegang 11 inv.nr. 6510 nr. 22; Tresoar toegang 8/4040 
+1 CONC nr. 51 en 55; toegang 16/161 mairie Mildam
+0 @I246@ INDI
+1 NAME Saakjen Arjens /Bloemsma/
+1 SEX F
+1 FAMS @F72@
+0 @I247@ INDI
+1 NAME Grietje Jans /de Jong/
+1 SEX F
+1 BIRT
+2 DATE 24 JUL 1834
+1 FAMC @F72@
+0 @I248@ INDI
+1 NAME Wilhelmus Franciscus /Eijssens/
+1 SEX M
+1 BIRT
+2 DATE BET. 1916 - 1998
+1 FAMC @F62@
+0 @I249@ INDI
+1 NAME Maria Geertruida /Eijssens/
+1 SEX F
+1 BIRT
+2 DATE 1918
+1 FAMC @F62@
+0 @I250@ INDI
+1 NAME Oeds Hendericus /Eijssens/
+1 SEX M
+1 BIRT
+2 DATE 1922
+1 FAMC @F62@
+0 @I251@ INDI
+1 NAME Hendericus Rudolph /Eijssens/
+1 SEX M
+1 BIRT
+2 DATE BET. 1925 - 1949
+1 FAMC @F62@
+0 @I252@ INDI
+1 NAME Lammert /Bouma/
+1 SEX M
+1 FAMC @F18@
+0 @I253@ INDI
+1 NAME Jeltsje /Bouma/
+1 SEX F
+1 FAMS @F35@
+1 FAMC @F18@
+0 @I254@ INDI
+1 NAME Ids /Bouma/
+1 SEX M
+1 FAMS @F42@
+1 FAMC @F18@
+0 @I255@ INDI
+1 NAME /Tjeerd/
+1 SEX M
+1 FAMS @F35@
+0 @I256@ INDI
+1 NAME Aize /van der Sluis/
+1 SEX M
+1 FAMS @F41@
+1 FAMC @F19@
+0 @I257@ INDI
+1 NAME Ids /van der Sluis/
+1 SEX M
+1 FAMC @F19@
+0 @I258@ INDI
+1 NAME /Els/
+1 SEX F
+1 FAMS @F41@
+0 @I259@ INDI
+1 NAME /Margreet/
+1 SEX F
+1 FAMS @F42@
+0 @I260@ INDI
+1 NAME /Hilco/
+1 SEX M
+1 FAMC @F35@
+0 @I261@ INDI
+1 NAME /Kees/
+1 SEX M
+1 FAMC @F35@
+0 @I262@ INDI
+1 NAME /Jelte/
+1 SEX M
+1 FAMC @F35@
+0 @I263@ INDI
+1 NAME Marrit /Jonkers/
+1 SEX F
+1 FAMS @F73@
+0 @I264@ INDI
+1 NAME Meindert /Bosma/
+1 SEX M
+1 FAMS @F74@
+0 @I265@ INDI
+1 NAME Jara /Bouma/
+1 SEX F
+1 FAMC @F42@
+0 @I266@ INDI
+1 NAME Stein /Bouma/
+1 SEX M
+1 FAMC @F42@
+0 @I267@ INDI
+1 NAME Ward /Bouma/
+1 SEX M
+1 FAMC @F42@
+0 @I268@ INDI
+1 NAME Pietje Antje /Piersma/
+1 SEX F
+1 BIRT
+2 DATE 9 JUN 1933
+2 PLAC Gorredijk
+1 DEAT
+2 DATE 22 DEC 2020
+2 PLAC Zwolle
+1 FAMS @F75@
+0 @I269@ INDI
+1 NAME Harry /Weidema/
+1 SEX M
+1 FAMC @F75@
+0 @I270@ INDI
+1 NAME Ineke /Weidema/
+1 SEX F
+1 FAMC @F75@
+0 @I271@ INDI
+1 NAME Gerardus Matheus /Terlage/
+1 SEX M
+1 FAMC @F61@
+0 @F01@ FAM
+1 HUSB @I016@
+1 WIFE @I092@
+1 MARR
+2 DATE 10 MAY 1929
+0 @F02@ FAM
+1 HUSB @I007@
+1 WIFE @I002@
+1 CHIL @I001@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I008@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 9 MAY 1946
+0 @F03@ FAM
+1 HUSB @I003@
+1 WIFE @I004@
+1 CHIL @I017@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I009@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I011@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I015@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I002@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 25 FEB 1909
+0 @F04@ FAM
+1 HUSB @I240@
+1 WIFE @I008@
+0 @F05@ FAM
+1 HUSB @I005@
+1 WIFE @I014@
+1 CHIL @I003@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 4 MAY 1879
+0 @F06@ FAM
+1 HUSB @I006@
+1 WIFE @I055@
+1 CHIL @I064@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I057@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I058@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I059@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I056@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I060@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I005@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 15 JUN 1823
+2 PLAC Schoterland
+0 @F07@ FAM
+1 HUSB @I009@
+1 WIFE @I010@
+1 CHIL @I024@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I025@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I026@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 15 MAY 1941
+0 @F08@ FAM
+1 HUSB @I012@
+1 WIFE @I013@
+1 CHIL @I004@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I036@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I042@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I040@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I043@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I038@
+2 _FREL Natural
+2 _MREL Natural
+0 @F09@ FAM
+1 HUSB @I129@
+1 WIFE @I130@
+1 CHIL @I013@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I154@
+2 _FREL Natural
+2 _MREL Natural
+0 @F10@ FAM
+1 HUSB @I016@
+1 WIFE @I015@
+1 CHIL @I019@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I020@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I021@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 28 APR 1938
+0 @F11@ FAM
+1 HUSB @I050@
+1 WIFE @I046@
+1 MARR
+2 DATE JAN 1945
+0 @F12@ FAM
+1 HUSB @I018@
+1 WIFE @I017@
+1 CHIL @I029@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I031@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 16 MAY 1935
+2 PLAC Opsterland
+0 @F13@ FAM
+1 HUSB @I022@
+1 WIFE @I019@
+1 CHIL @I077@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I078@
+2 _FREL Natural
+2 _MREL Natural
+0 @F14@ FAM
+1 HUSB @I021@
+1 WIFE @I023@
+1 CHIL @I033@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I034@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I035@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I079@
+2 _FREL Natural
+2 _MREL Natural
+0 @F15@ FAM
+1 HUSB @I026@
+1 WIFE @I027@
+1 CHIL @I085@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I086@
+2 _FREL Natural
+2 _MREL Natural
+0 @F16@ FAM
+1 HUSB @I028@
+1 WIFE @I024@
+1 CHIL @I087@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I088@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I089@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I090@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I091@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 14 AUG 1962
+2 PLAC Beetsterzwaag
+0 @F17@ FAM
+1 HUSB @I051@
+1 WIFE @I047@
+0 @F18@ FAM
+1 HUSB @I029@
+1 WIFE @I030@
+1 CHIL @I252@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I253@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I254@
+2 _FREL Natural
+2 _MREL Natural
+0 @F19@ FAM
+1 HUSB @I032@
+1 WIFE @I031@
+1 CHIL @I256@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I257@
+2 _FREL Natural
+2 _MREL Natural
+0 @F20@ FAM
+1 HUSB @I054@
+1 WIFE @I013@
+1 MARR
+2 DATE 27 MAY 1909
+0 @F21@ FAM
+1 HUSB @I036@
+1 WIFE @I037@
+1 MARR
+2 DATE 15 MAY 1925
+0 @F22@ FAM
+1 HUSB @I039@
+1 WIFE @I038@
+1 MARR
+2 DATE 31 MAY 1923
+0 @F23@ FAM
+1 HUSB @I041@
+1 WIFE @I040@
+1 MARR
+2 DATE 14 MAY 1914
+0 @F24@ FAM
+1 HUSB @I043@
+1 WIFE @I044@
+1 MARR
+2 DATE 6 SEP 1917
+0 @F25@ FAM
+1 HUSB @I042@
+1 WIFE @I045@
+1 CHIL @I046@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I047@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I048@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I049@
+2 _FREL Natural
+2 _MREL Natural
+0 @F26@ FAM
+1 HUSB @I052@
+1 WIFE @I053@
+1 CHIL @I012@
+2 _FREL Natural
+2 _MREL Natural
+0 @F27@ FAM
+1 HUSB @I061@
+1 WIFE @I057@
+1 CHIL @I101@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I100@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I106@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I104@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I102@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I103@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I105@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 29 APR 1855
+0 @F28@ FAM
+1 HUSB @I060@
+1 WIFE @I062@
+1 CHIL @I113@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I112@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I114@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 16 MAR 1862
+0 @F29@ FAM
+1 HUSB @I059@
+1 WIFE @I063@
+1 CHIL @I070@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I071@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I075@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I073@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I120@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I074@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I069@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I072@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 22 FEB 1863
+0 @F30@ FAM
+1 HUSB @I064@
+1 WIFE @I065@
+1 CHIL @I098@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I097@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 17 APR 1853
+0 @F31@ FAM
+1 HUSB @I066@
+1 WIFE @I056@
+1 CHIL @I111@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I107@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I108@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I109@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I110@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 17 APR 1867
+2 PLAC Schoterland
+0 @F32@ FAM
+1 HUSB @I067@
+1 WIFE @I068@
+1 CHIL @I132@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I133@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I006@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I093@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 31 DEC 1797
+2 PLAC Schurega
+0 @F33@ FAM
+1 HUSB @I076@
+1 WIFE @I049@
+0 @F34@ FAM
+1 CHIL @I081@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I082@
+2 _FREL Natural
+2 _MREL Natural
+0 @F35@ FAM
+1 HUSB @I255@
+1 WIFE @I253@
+1 CHIL @I260@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I261@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I262@
+2 _FREL Natural
+2 _MREL Natural
+0 @F36@ FAM
+1 HUSB @I025@
+1 WIFE @I152@
+1 CHIL @I083@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I084@
+2 _FREL Natural
+2 _MREL Natural
+0 @F37@ FAM
+1 HUSB @I093@
+1 WIFE @I094@
+1 MARR
+2 DATE 8 APR 1827
+2 PLAC Schoterland
+0 @F38@ FAM
+1 HUSB @I095@
+1 WIFE @I096@
+1 CHIL @I067@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I080@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 4 APR 1762
+2 PLAC Hoornsterzwaag
+0 @F39@ FAM
+1 HUSB @I099@
+1 WIFE @I097@
+1 CHIL @I186@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I184@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I181@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I183@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I182@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I187@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 27 MAY 1883
+2 PLAC Schoterland
+0 @F40@ FAM
+1 HUSB @I156@
+1 WIFE @I157@
+1 CHIL @I062@
+2 _FREL Natural
+2 _MREL Natural
+0 @F41@ FAM
+1 HUSB @I256@
+1 WIFE @I258@
+0 @F42@ FAM
+1 HUSB @I254@
+1 WIFE @I259@
+1 CHIL @I265@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I266@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I267@
+2 _FREL Natural
+2 _MREL Natural
+0 @F43@ FAM
+1 HUSB @I115@
+1 WIFE @I112@
+1 MARR
+2 DATE 17 MAR 1901
+0 @F44@ FAM
+1 HUSB @I116@
+1 WIFE @I112@
+1 MARR
+2 DATE 12 MAY 1910
+0 @F45@ FAM
+1 HUSB @I117@
+1 WIFE @I113@
+1 CHIL @I172@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I169@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I174@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I171@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I170@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I167@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I168@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I173@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I166@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I165@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 16 MAR 1884
+0 @F46@ FAM
+1 HUSB @I118@
+1 WIFE @I112@
+1 CHIL @I177@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I179@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I178@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I176@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I175@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 27 NOV 1887
+0 @F47@ FAM
+1 HUSB @I069@
+1 WIFE @I119@
+1 CHIL @I128@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 26 FEB 1905
+0 @F48@ FAM
+1 HUSB @I121@
+1 WIFE @I071@
+1 CHIL @I191@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I196@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I193@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I195@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I194@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I197@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I192@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 21 APR 1889
+0 @F49@ FAM
+1 HUSB @I122@
+1 WIFE @I072@
+1 CHIL @I215@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I216@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I217@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I218@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I219@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I220@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 4 JUN 1908
+0 @F50@ FAM
+1 HUSB @I123@
+1 WIFE @I120@
+1 CHIL @I198@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I199@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I200@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I201@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I202@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I203@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I204@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I205@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 1 MAY 1902
+0 @F51@ FAM
+1 HUSB @I124@
+1 WIFE @I073@
+1 CHIL @I188@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I190@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I189@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I180@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I185@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE MAR 1897
+0 @F52@ FAM
+1 HUSB @I125@
+1 WIFE @I074@
+1 CHIL @I208@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I209@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I210@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I211@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I212@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I213@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I214@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 5 NOV 1903
+0 @F53@ FAM
+1 HUSB @I126@
+1 WIFE @I070@
+1 CHIL @I139@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I140@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I141@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I142@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I143@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I206@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I207@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 7 SEP 1884
+0 @F54@ FAM
+1 HUSB @I069@
+1 WIFE @I127@
+1 CHIL @I242@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 29 SEP 1928
+2 PLAC Nieuwolda
+0 @F55@ FAM
+1 HUSB @I131@
+1 CHIL @I063@
+2 _FREL Natural
+2 _MREL Natural
+0 @F56@ FAM
+1 HUSB @I134@
+1 WIFE @I135@
+1 CHIL @I055@
+2 _FREL Natural
+2 _MREL Natural
+0 @F57@ FAM
+1 HUSB @I114@
+1 WIFE @I136@
+1 CHIL @I144@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I145@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I137@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I148@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I146@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 12 FEB 1896
+2 PLAC Haarlem
+0 @F58@ FAM
+1 HUSB @I138@
+1 WIFE @I137@
+1 MARR
+2 DATE 14 NOV 1928
+2 PLAC Nieuwer-Amstel
+0 @F59@ FAM
+1 HUSB @I146@
+1 WIFE @I147@
+1 MARR
+2 DATE 4 MAY 1927
+2 PLAC Amsterdam
+0 @F60@ FAM
+1 HUSB @I148@
+1 WIFE @I149@
+1 MARR
+2 DATE 28 DEC 1927
+2 PLAC Amsterdam
+0 @F61@ FAM
+1 HUSB @I150@
+1 WIFE @I145@
+1 CHIL @I271@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 31 MAR 1921
+2 PLAC Amsterdam
+1 _MSTAT Friends
+0 @F62@ FAM
+1 HUSB @I151@
+1 WIFE @I144@
+1 CHIL @I248@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I249@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I250@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I251@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 28 OCT 1915
+2 PLAC Amsterdam
+0 @F63@ FAM
+1 HUSB @I153@
+1 WIFE @I080@
+0 @F64@ FAM
+1 HUSB @I155@
+1 WIFE @I154@
+0 @F65@ FAM
+1 HUSB @I128@
+1 WIFE @I158@
+1 CHIL @I159@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I160@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 1 JUN 1950
+0 @F66@ FAM
+1 WIFE @I162@
+1 CHIL @I163@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I164@
+2 _FREL Natural
+2 _MREL Natural
+0 @F67@ FAM
+1 HUSB @I221@
+1 WIFE @I222@
+1 CHIL @I122@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I223@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I224@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I225@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I226@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I227@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 8 JUN 1878
+0 @F68@ FAM
+1 HUSB @I228@
+1 WIFE @I229@
+1 CHIL @I230@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I233@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I232@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I121@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I234@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I231@
+2 _FREL Natural
+2 _MREL Natural
+0 @F69@ FAM
+1 HUSB @I235@
+1 WIFE @I236@
+1 CHIL @I239@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I123@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I237@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I238@
+2 _FREL Natural
+2 _MREL Natural
+0 @F70@ FAM
+1 HUSB @I241@
+1 WIFE @I001@
+0 @F71@ FAM
+1 HUSB @I161@
+1 WIFE @I243@
+1 CHIL @I094@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I244@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I245@
+2 _FREL Natural
+2 _MREL Natural
+0 @F72@ FAM
+1 HUSB @I244@
+1 WIFE @I246@
+1 CHIL @I247@
+2 _FREL Natural
+2 _MREL Natural
+1 MARR
+2 DATE 12 SEP 1824
+0 @F73@ FAM
+1 HUSB @I086@
+1 WIFE @I263@
+0 @F74@ FAM
+1 HUSB @I264@
+1 WIFE @I085@
+0 @F75@ FAM
+1 HUSB @I242@
+1 WIFE @I268@
+1 CHIL @I269@
+2 _FREL Natural
+2 _MREL Natural
+1 CHIL @I270@
+2 _FREL Natural
+2 _MREL Natural
+0 TRLR
