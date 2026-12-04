@@ -1,0 +1,1723 @@
+0 HEAD
+1 SOUR FTW
+2 VERS 7.00
+2 NAME Family Tree Maker for Windows
+2 CORP The Learning Company, Inc., Banner Blue Division
+3 ADDR 39500 Stevenson Pl.  #204
+4 CONT Fremont, CA 95439
+3 PHON (510) 794-6850
+1 DEST FTM
+1 DATE 4 DEC 2026
+1 CHAR ANSI
+1 SUBM @SUBM@
+1 FILE D:\J-drive\Prive\STAMBOOM\FTW\SLUITER-dec-2026.GED
+1 GEDC
+2 VERS 5.5
+0 @SUBM@ SUBM
+0 @I001@ INDI
+1 NAME Arnoldus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 5 FEB 1880
+2 PLAC Oldehove
+1 DEAT
+2 DATE 12 JUL 1972
+2 PLAC Zuidhorn
+1 _FA1
+2 PLAC Kruidenier
+1 FAMS @F01@
+1 FAMS @F02@
+1 FAMC @F03@
+0 @I002@ INDI
+1 NAME Trijntje /Smit/
+1 SEX F
+1 BIRT
+2 DATE 12 SEP 1879
+2 PLAC Loppersum
+1 FAMS @F02@
+0 @I003@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 19 AUG 1910
+2 PLAC Oldehove
+1 FAMS @F18@
+1 FAMC @F02@
+0 @I004@ INDI
+1 NAME Grietje Anje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 21 FEB 1914
+1 DEAT
+2 DATE 1996
+2 PLAC Assen
+1 FAMS @F20@
+1 FAMC @F02@
+0 @I005@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 30 SEP 1849
+2 PLAC Oldehove
+1 DEAT
+2 DATE 1 SEP 1915
+1 _FA1
+2 PLAC Schoenmaker
+1 FAMS @F03@
+1 FAMC @F04@
+0 @I006@ INDI
+1 NAME Anje /Bolhuis/
+1 SEX F
+1 BIRT
+2 DATE 22 NOV 1853
+2 PLAC Noorddijk
+1 DEAT
+2 DATE 26 FEB 1912
+1 FAMS @F03@
+1 FAMC @F11@
+0 @I007@ INDI
+1 NAME Arnoldus Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 9 FEB 1813
+2 PLAC Leens
+1 DEAT
+2 DATE 4 MAY 1860
+2 PLAC Oldehove
+1 OCCU
+2 PLAC (grof)smid
+1 FAMS @F04@
+1 FAMC @F05@
+0 @I008@ INDI
+1 NAME Jelderke Jans /Lamer/
+1 SEX F
+1 BIRT
+2 DATE 28 JAN 1815
+2 PLAC Oldehove
+1 DEAT
+2 DATE 16 OCT 1898
+2 PLAC Oldehove
+1 OCCU
+2 PLAC Winkelierster
+1 FAMS @F04@
+1 FAMC @F08@
+1 NOTE @NI008@
+0 @NI008@ NOTE
+1 CONC Haar graf is te vinden op de begraafplaats te Oldehove, rij K, nr. 30
+0 @I009@ INDI
+1 NAME Andries Arnoldus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 17 JUN 1782
+2 PLAC Ezinge
+1 DEAT
+2 DATE 2 MAR 1841
+2 PLAC Vliedorp (Ulrum)
+1 OCCU
+2 PLAC Schoenmaker
+1 FAMS @F05@
+1 FAMC @F06@
+0 @I010@ INDI
+1 NAME Trijntje Pieters /Visser/
+1 SEX F
+1 BIRT
+2 DATE 5 NOV 1787
+2 PLAC Vierhuizen
+1 DEAT
+2 DATE 21 JUL 1852
+2 PLAC Ulrum
+1 FAMS @F05@
+1 FAMC @F07@
+0 @I011@ INDI
+1 NAME Arnoldus Lambertus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 17 JUL 1744
+2 PLAC Ezinge
+1 FAMS @F06@
+1 FAMC @F27@
+0 @I012@ INDI
+1 NAME Trijntje /Andries/
+1 SEX F
+1 BIRT
+2 DATE 4 JUL 1747
+2 PLAC Ezinge
+1 FAMS @F06@
+0 @I013@ INDI
+1 NAME Pieter /Feijes/
+1 SEX M
+1 FAMS @F07@
+0 @I014@ INDI
+1 NAME Diewertje /Jacobs/
+1 SEX F
+1 BIRT
+2 DATE 20 MAR 1757
+1 FAMS @F07@
+0 @I015@ INDI
+1 NAME Jan Roelfs /Lamer/
+1 SEX M
+1 BIRT
+2 DATE 17 SEP 1766
+2 PLAC Oldehove
+1 DEAT
+2 DATE 31 OCT 1831
+2 PLAC Oldehove
+1 _FA1
+2 PLAC Glazenmaker
+1 FAMS @F08@
+1 FAMC @F09@
+0 @I016@ INDI
+1 NAME Geertje Klaassens /Schipper/
+1 SEX F
+1 BIRT
+2 DATE 8 MAY 1785
+2 PLAC Oldehove
+1 DEAT
+2 DATE 31 MAY 1833
+2 PLAC Oldehove
+1 FAMS @F08@
+1 FAMC @F10@
+0 @I017@ INDI
+1 NAME Roelf /Jans/
+1 SEX M
+1 FAMS @F09@
+0 @I018@ INDI
+1 NAME Geeske /Pieters/
+1 SEX F
+1 FAMS @F09@
+0 @I019@ INDI
+1 NAME Klaas /Freerks/
+1 SEX M
+1 BIRT
+2 DATE 28 AUG 1756
+2 PLAC Oldehove
+1 FAMS @F10@
+0 @I020@ INDI
+1 NAME Jelderke /Driewes/
+1 SEX F
+1 BIRT
+2 DATE 10 JUN 1760
+2 PLAC Oldehove
+1 FAMS @F10@
+0 @I021@ INDI
+1 NAME Jan Jans /Bolhuis/
+1 SEX M
+1 BIRT
+2 DATE 19 AUG 1815
+2 PLAC Thesinge
+1 DEAT
+2 DATE 8 NOV 1871
+2 PLAC Feerwerd
+1 _FA1
+2 PLAC Landbouwer
+1 FAMS @F11@
+1 FAMC @F12@
+0 @I022@ INDI
+1 NAME Annegien Luithes /Huisman/
+1 SEX F
+1 BIRT
+2 DATE 31 DEC 1823
+2 PLAC Westerbroek
+1 _FA1
+2 PLAC Winkelierster
+1 FAMS @F11@
+1 FAMC @F15@
+0 @I023@ INDI
+1 NAME Jan Jans /Bolhuis/
+1 SEX M
+1 BIRT
+2 DATE 6 MAR 1759
+2 PLAC Ten Boer
+1 DEAT
+2 DATE 23 NOV 1855
+2 PLAC Noorddijk
+1 _FA1
+2 PLAC Landbouwer
+1 FAMS @F12@
+1 FAMC @F13@
+0 @I024@ INDI
+1 NAME Anje Klasen /Niehof/
+1 SEX F
+1 BIRT
+2 DATE 21 AUG 1791
+2 PLAC Ten Boer
+1 DEAT
+2 DATE 11 MAY 1883
+1 FAMS @F12@
+1 FAMC @F14@
+0 @I025@ INDI
+1 NAME Jan Roelfs /Bolhuis/
+1 SEX M
+1 _FA1
+2 PLAC Landbouwer
+1 FAMS @F13@
+0 @I026@ INDI
+1 NAME Geesje Nannings /Bierma/
+1 SEX F
+1 DEAT
+2 DATE 5 FEB 1802
+2 PLAC Ten Boer
+1 FAMS @F13@
+0 @I027@ INDI
+1 NAME Klaas Jans /Niehof/
+1 SEX M
+1 _FA1
+2 PLAC Landbouwer
+1 FAMS @F14@
+0 @I028@ INDI
+1 NAME Kornelske /Jans/
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1767
+2 PLAC Ten Boer
+1 FAMS @F14@
+0 @I029@ INDI
+1 NAME Luitje Gerrits /Huisman/
+1 SEX M
+1 BIRT
+2 DATE 30 DEC 1793
+2 PLAC Harkstede
+1 DEAT
+2 DATE 11 DEC 1883
+2 PLAC Westerbroek
+1 _FA1
+2 PLAC Arbeider
+1 FAMS @F15@
+1 FAMC @F16@
+0 @I030@ INDI
+1 NAME Antje /Bruins/
+1 SEX F
+1 BIRT
+2 PLAC Noorddijk
+1 FAMS @F15@
+1 FAMC @F17@
+0 @I031@ INDI
+1 NAME Gerrit Ommkes /Huisman/
+1 SEX M
+1 FAMS @F16@
+0 @I032@ INDI
+1 NAME Annegien /Pieters/
+1 SEX F
+1 DEAT
+2 DATE 13 OCT 1817
+2 PLAC Westerbroek
+1 FAMS @F16@
+0 @I033@ INDI
+1 NAME Brune /Aaldriks/
+1 SEX M
+1 FAMS @F17@
+0 @I034@ INDI
+1 NAME Kornelske /Klaassens/
+1 SEX F
+1 FAMS @F17@
+0 @I035@ INDI
+1 NAME Eelke /Zondervan/
+1 SEX F
+1 BIRT
+2 DATE 15 DEC 1869
+2 PLAC Leeuwarden
+1 DEAT
+2 DATE 18 OCT 1906
+2 PLAC Oldehove
+1 FAMS @F01@
+1 FAMC @F53@
+0 @I036@ INDI
+1 NAME Grietje /Wierenga/
+1 SEX F
+1 BIRT
+2 DATE 10 SEP 1919
+1 FAMS @F18@
+0 @I037@ INDI
+1 NAME Selina Trijntje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 9 APR 1950
+2 PLAC Oldehove
+1 FAMC @F18@
+0 @I038@ INDI
+1 NAME Arnoldus Ekke /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 2 NOV 1952
+2 PLAC Oldehove
+1 FAMS @F19@
+1 FAMC @F18@
+0 @I039@ INDI
+1 NAME Auwke /de Vries/
+1 SEX F
+1 BIRT
+2 DATE 26 FEB 1951
+1 FAMS @F19@
+0 @I040@ INDI
+1 NAME Jan /Ruiter/
+1 SEX M
+1 BIRT
+2 DATE 12 JUN 1900
+2 PLAC Noordhorn?
+1 DEAT
+2 PLAC Westerbork
+1 FAMS @F20@
+0 @I041@ INDI
+1 NAME Arnoldus Albert /Ruiter/
+1 SEX M
+1 BIRT
+2 DATE 2 JAN 1944
+1 FAMC @F20@
+0 @I042@ INDI
+1 NAME Anna Trijntje Johanna /Ruiter/
+1 SEX F
+1 BIRT
+2 DATE 3 MAR 1945
+1 FAMC @F20@
+0 @I043@ INDI
+1 NAME Andries Eize /Ruiter/
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1946
+1 FAMC @F20@
+0 @I044@ INDI
+1 NAME Albert Jan /Ruiter/
+1 SEX M
+1 BIRT
+2 DATE 3 SEP 1950
+2 PLAC Westerbork
+1 DEAT
+2 DATE 5 JUN 2017
+2 PLAC Zuidhorn
+1 FAMC @F20@
+0 @I045@ INDI
+1 NAME Pieter Hendrik /Ruiter/
+1 SEX M
+1 BIRT
+2 DATE 5 SEP 1953
+1 FAMC @F20@
+0 @I046@ INDI
+1 NAME Jelderke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 9 OCT 1875
+2 PLAC Oldehove
+1 DEAT
+2 DATE 12 OCT 1876
+1 FAMC @F03@
+0 @I047@ INDI
+1 NAME Jelderke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 23 JAN 1877
+2 PLAC Aduard
+1 DEAT
+2 DATE 25 APR 1877
+1 FAMC @F03@
+0 @I048@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 19 FEB 1878
+2 PLAC Oldehove
+1 DEAT
+2 DATE 25 MAR 1886
+1 FAMC @F03@
+0 @I049@ INDI
+1 NAME Andries Cornelis /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 24 JUL 1906
+1 DEAT
+2 DATE 20 AUG 1906
+2 PLAC Oldehove
+1 FAMC @F01@
+0 @I050@ INDI
+1 NAME Annechien /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 18 SEP 1882
+1 DEAT
+2 DATE 1974
+1 FAMC @F03@
+0 @I051@ INDI
+1 NAME Jelte /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 10 OCT 1884
+2 PLAC Oldehove
+1 DEAT
+2 DATE 11 NOV 1888
+1 FAMC @F03@
+0 @I052@ INDI
+1 NAME Luitje /Sluiter/
+1 BIRT
+2 DATE 31 OCT 1885
+2 PLAC Oldehove
+1 FAMS @F44@
+1 FAMC @F03@
+0 @I053@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1889
+2 PLAC Oldehove
+1 DEAT
+2 DATE 18 JAN 1968
+1 FAMS @F21@
+1 FAMC @F03@
+0 @I054@ INDI
+1 NAME Annechien /Bolhuis/
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1897
+2 PLAC Noorddijk
+1 DEAT
+2 DATE 20 JUN 1964
+1 FAMS @F21@
+0 @I055@ INDI
+1 NAME Jelderke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 1 APR 1887
+2 PLAC Oldehove
+1 DEAT
+2 DATE JAN 1974
+1 FAMC @F03@
+0 @I056@ INDI
+1 NAME Levenloos /Sluiter/
+1 BIRT
+2 DATE 15 DEC 1888
+2 PLAC Oldehove
+1 DEAT
+2 DATE 15 DEC 1888
+2 PLAC Oldehove
+1 FAMC @F03@
+0 @I057@ INDI
+1 NAME Luitje /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 17 FEB 1892
+2 PLAC Oldehove
+1 FAMC @F03@
+0 @I058@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1894
+2 PLAC Oldehove
+1 DEAT
+2 DATE 20 FEB 1973
+1 FAMS @F22@
+1 FAMS @F23@
+1 FAMC @F03@
+0 @I059@ INDI
+1 NAME Stofferdina /Velthuis/
+1 SEX F
+1 BIRT
+2 DATE 24 SEP 1894
+2 PLAC Leek
+1 DEAT
+2 DATE 24 JUN 1942
+1 FAMS @F22@
+0 @I060@ INDI
+1 NAME Trientje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 23 JAN 1877
+1 FAMC @F03@
+0 @I061@ INDI
+1 NAME Annie Roelfina /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 1 JUN 1917
+2 PLAC Roden
+1 FAMC @F22@
+0 @I062@ INDI
+1 NAME Roelfina Annie /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1919
+2 PLAC Roden
+1 FAMC @F22@
+0 @I063@ INDI
+1 NAME Henderika /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 30 MAR 1923
+2 PLAC Groningen
+1 FAMC @F22@
+0 @I064@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 4 APR 1927
+2 PLAC Groningen
+1 DEAT
+2 DATE 20 DEC 1947
+1 FAMC @F22@
+0 @I065@ INDI
+1 NAME Hendrik /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 22 SEP 1929
+2 PLAC Groningen
+1 FAMC @F22@
+0 @I066@ INDI
+1 NAME Grietje Aukje /Guinter/
+1 SEX F
+1 BIRT
+2 DATE 18 NOV 1903
+2 PLAC Roden
+1 FAMS @F23@
+0 @I067@ INDI
+1 NAME Lien /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 30 AUG 1947
+2 PLAC Groningen
+1 FAMC @F23@
+0 @I068@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 16 AUG 1926
+2 PLAC Groningen
+1 FAMS @F24@
+1 FAMC @F21@
+0 @I069@ INDI
+1 NAME Geertruida /van Es/
+1 SEX F
+1 BIRT
+2 DATE 1 SEP 1924
+2 PLAC Eelde
+1 FAMS @F24@
+0 @I070@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 24 JUL 1945
+2 PLAC De Punt
+1 FAMS @F25@
+1 FAMC @F24@
+0 @I071@ INDI
+1 NAME Kornelis /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1952
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I072@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 25 SEP 1953
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I073@ INDI
+1 NAME Gerard /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 27 APR 1955
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I074@ INDI
+1 NAME Anneke Wubbegina /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 31 DEC 1958
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I075@ INDI
+1 NAME Luit /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1960
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I076@ INDI
+1 NAME Wubbegina Anneke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 27 FEB 1963
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I077@ INDI
+1 NAME Geertruida /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 18 JUL 1964
+2 PLAC Groningen
+1 FAMC @F24@
+0 @I078@ INDI
+1 NAME Jantje Annechien /Kremer/
+1 SEX F
+1 BIRT
+2 DATE 13 JUN 1946
+2 PLAC Amersfoort
+1 FAMS @F25@
+0 @I079@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 18 MAY 1968
+2 PLAC Winsum
+1 FAMS @F26@
+1 FAMC @F25@
+0 @I080@ INDI
+1 NAME Janny /Burgstra/
+1 SEX F
+1 FAMS @F26@
+0 @I081@ INDI
+1 NAME Lammert /Arnoldi/
+1 SEX M
+1 FAMS @F27@
+0 @I082@ INDI
+1 NAME Annegijn /Jans/
+1 SEX F
+1 BIRT
+2 DATE 18 JAN 1723/24
+2 PLAC Ezinge
+1 FAMS @F27@
+1 FAMC @F49@
+0 @I083@ INDI
+1 NAME Jan Lambertus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 14 JUL 1754
+2 PLAC Ezinge
+1 DEAT
+2 DATE 31 JAN 1835
+1 FAMS @F41@
+1 FAMC @F27@
+1 NOTE @NI083@
+0 @NI083@ NOTE
+1 CONC Uit de verzamelklapper over huwelijken blijkt dat in januari 1792 het 
+1 CONC huwelijk is gesloten tussen ene Jan Sluiter uit Ezinge met ene Jantjen 
+1 CONC Hartzma. Het is niet duidelijk of het om deze Jan Sluiter gaat, maar dat 
+1 CONC is nagenoeg zeker.
+1 CONT
+1 CONT Volgens notities was hij bij overleiden 80 jaar oud, en liet zijn weduwe 
+1 CONC en 5 kinderen na.
+1 CONT
+1 CONT Hij heeft gewoond (en is overleden) huis nr. 27 te Niehove
+0 @I084@ INDI
+1 NAME Trientje Andries /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 23 OCT 1814
+2 PLAC Leens
+1 FAMS @F43@
+1 FAMC @F05@
+0 @I085@ INDI
+1 NAME Deitje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1815
+2 PLAC Leens
+1 DEAT
+2 DATE 6 MAR 1891
+1 FAMS @F42@
+1 FAMC @F05@
+0 @I086@ INDI
+1 NAME Treintje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 2 AUG 1836
+2 PLAC Oldehove
+1 DEAT
+2 DATE 13 MAY 1914
+2 PLAC Oldehove
+1 FAMS @F28@
+1 FAMC @F04@
+1 NOTE @NI086@
+0 @NI086@ NOTE
+1 CONC Haar graf is nog aanwezig op de begraafplaats van Oldehove
+0 @I087@ INDI
+1 NAME Jan Pieters /Nanninga/
+1 SEX M
+1 FAMS @F28@
+0 @I088@ INDI
+1 NAME Geertje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 9 APR 1844
+2 PLAC Oldehove
+1 FAMS @F46@
+1 FAMC @F04@
+0 @I089@ INDI
+1 NAME Anna /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 15 DEC 1846
+2 PLAC Oldehove
+1 FAMS @F29@
+1 FAMC @F04@
+0 @I090@ INDI
+1 NAME Gezina /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1852
+2 PLAC Oldehove
+1 FAMC @F04@
+0 @I091@ INDI
+1 NAME Harm /Vogelzang/
+1 SEX M
+1 OCCU
+2 PLAC Timmerman
+1 FAMS @F29@
+0 @I092@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 21 FEB 1841
+2 PLAC Oldehove
+1 DEAT
+2 DATE 27 APR 1894
+1 OCCU
+2 PLAC Smidsknecht, grofsmid, koopman en dagloner
+1 FAMS @F30@
+1 FAMC @F04@
+0 @I093@ INDI
+1 NAME Geeske /Rosema/
+1 SEX F
+1 BIRT
+2 DATE 5 NOV 1841
+2 PLAC Tolbert
+1 DEAT
+2 DATE 5 NOV 1915
+2 PLAC Groningen
+1 FAMS @F30@
+1 NOTE @NI093@
+0 @NI093@ NOTE
+1 CONC Ze is begraven op de Noorderbegraagplaats te Groningen. Haar graf is daar 
+1 CONC nog aanwezig, , 4e klasse, allerlaatste rij,, geheel achteraan,  links 
+1 CONC van het middenpad. In hetzelfde graf rust ook haar dochter Martje Sluiter.
+0 @I094@ INDI
+1 NAME Arnoldus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1868
+2 PLAC Oldehove
+1 DEAT
+2 DATE 17 FEB 1958
+1 FAMS @F31@
+1 FAMC @F30@
+1 NOTE @NI094@
+0 @NI094@ NOTE
+1 CONC Arnoldus Sluiter was achtereenvolgens gasthuisvader en koster (van de 
+1 CONC Westerkerk a.d. Kraneweg te Groningen).
+1 CONT Het echtpaar heeft lange tijd gewoond a.d. Selwerderstraat nr.4 te 
+1 CONC Groningen.
+0 @I095@ INDI
+1 NAME Martje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 13 JAN 1871
+2 PLAC Oldehove
+1 DEAT
+2 DATE 1 JUL 1935
+2 PLAC Groningen
+1 FAMS @F50@
+1 FAMC @F30@
+1 NOTE @NI095@
+0 @NI095@ NOTE
+1 CONC Zij is niet gehuwd geweest. Ze heeft lange tijd gewoond aan de Paralelweg 
+1 CONC nabij het Noorderstation in Groningen.
+0 @I096@ INDI
+1 NAME Jelderke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 21 MAR 1873
+2 PLAC Oldehove
+1 FAMS @F32@
+1 FAMC @F30@
+1 NOTE @NI096@
+0 @NI096@ NOTE
+1 CONC Jelderke Sluiter en Jan van der Laan zouden kort na hyun huwelijk naar de 
+1 CONC USA zijn ge-emigreerd.
+0 @I097@ INDI
+1 NAME Jacob /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1876
+2 PLAC Niehove
+1 FAMC @F30@
+1 NOTE @NI097@
+0 @NI097@ NOTE
+1 CONC Van Jakob Sluiter is bekend dat hij kort voor of net na 1900 naar Amerika 
+1 CONC is ge-emigreerd. Volgens nog niet bevestigde berichten zou hij daar 
+1 CONC getrouwd zijn en vrijwel zeker kinderen hebben.
+0 @I098@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 21 DEC 1880
+2 PLAC Niehove
+1 DEAT
+2 DATE 26 NOV 1956
+2 PLAC Groningen
+1 FAMS @F33@
+1 FAMS @F34@
+1 FAMC @F30@
+0 @I099@ INDI
+1 NAME Hendrikje /Timmersma/
+1 SEX F
+1 BIRT
+2 DATE 10 SEP 1867
+2 PLAC Oldekerk
+1 DEAT
+2 DATE 28 DEC 1956
+2 PLAC Groningen
+1 FAMS @F31@
+0 @I100@ INDI
+1 NAME Jan /van der Laan/
+1 SEX M
+1 FAMS @F32@
+0 @I101@ INDI
+1 NAME Anke /Rosema/
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1880
+2 PLAC Tolbert
+1 DEAT
+2 DATE 15 MAR 1911
+2 PLAC Groningen
+1 FAMS @F33@
+1 NOTE @NI101@
+0 @NI101@ NOTE
+1 CONC Anke Rosema is jong gestorven. Ze is overleden in het Academisch 
+1 CONC Ziekenhuis te Groningen, alwaar haar vierde kind geboren moest worden. Ze 
+1 CONC is begraven op de Noorderbegraafplaats te Groningen, 4e klas, rij 9, nr. 
+1 CONC 48. Een grafmonument is niet meer aanwezig.
+0 @I102@ INDI
+1 NAME Geertje /Kremer/
+1 SEX F
+1 BIRT
+2 DATE 19 NOV 1884
+2 PLAC Enumatil
+1 DEAT
+2 DATE 15 JAN 1977
+2 PLAC Groningen
+1 FAMS @F34@
+1 NOTE @NI102@
+0 @NI102@ NOTE
+1 CONC Geertje overleed in het Treslinghuis, een verzorgingshuis
+0 @I103@ INDI
+1 NAME Annechien /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1917
+2 PLAC Groningen
+1 DEAT
+2 DATE 24 FEB 1973
+2 PLAC Winschoten
+1 OCCU
+2 PLAC Maatschappelijk Werkster
+1 FAMC @F34@
+1 NOTE @NI103@
+0 @NI103@ NOTE
+1 CONC Annechien bleef ongehuwd. Ze was maatschappelijk werkster, werkzaam als 
+1 CONC hoofd van de vrouwenafdeling op de werkplaats voor sociale 
+1 CONC werkvoorziening te Winschoten. Ze overleed t.g.v. een ernstige ziekte in 
+1 CONC het St. Lukas Ziekenhuis te Winschoten.
+0 @I104@ INDI
+1 NAME Arnoldus Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 17 MAY 1928
+2 PLAC Groningen
+1 OCCU
+2 PLAC Beroepsmilitair
+1 FAMS @F35@
+1 FAMC @F34@
+1 NOTE @NI104@
+0 @NI104@ NOTE
+1 CONC Arnoldus Andries was als beroepsmilitair gelegerd en woonachtig in 
+1 CONC Zuidlaren. Het huwelijk bracht 3 kinderen, allen dochters voort.
+0 @I105@ INDI
+1 NAME Christina /Helder/
+1 SEX F
+1 BIRT
+2 PLAC Zuidhorn
+1 FAMS @F35@
+0 @I106@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 16 JAN 1904
+2 PLAC Groningen
+1 DEAT
+2 DATE 6 OCT 1941
+2 PLAC Groningen
+1 OCCU
+2 PLAC Chauffeur
+1 FAMS @F38@
+1 FAMC @F33@
+1 NOTE @NI106@
+0 @NI106@ NOTE
+1 CONC Jan Sluiter was chauffer bij de fa. Dethmers en Co, een firma in 
+1 CONC bakkerijgrondstoffen aan het Hoendiep te Hoogkerk. Tijdens zijn werk 
+1 CONC overkwam hem eem ongeval waarvan hij overleed. Op maandag 6 oktober 1941, 
+1 CONC omstreeks 10:00 uur, geraakte hij met de door hem bestuurde vrachtauto op 
+1 CONC de spoorwegovergang in de van Heemskerkstraat te Groningen, nabij de 
+1 CONC Suikerfabriek, in botsing met een trein.
+1 CONT Het noodlot wilde dat er op die dag voor het eerst over die spoorleijn 
+1 CONC een extra trein reed, terwijl de overwegwachter, daar nog niet aan gewend 
+1 CONC zijnde, vergat de overwegbomen te sluiten.
+0 @I107@ INDI
+1 NAME Lamke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 5 JUL 1907
+2 PLAC Groningen
+1 DEAT
+2 DATE 20 AUG 1984
+2 PLAC Groningen
+1 BURI
+2 DATE 23 AUG 1984
+2 PLAC Hoogkerk
+1 FAMS @F37@
+1 FAMC @F33@
+1 NOTE @NI107@
+0 @NI107@ NOTE
+1 CONC Is geboren in het perceel Noorderstationsstraat 38. Zij en haar man 
+1 CONC hebben lange tijd gewoond aan de Peizerweg nr. 259.
+1 CONT
+1 CONT Was de laatste jaren van haar leven woonachtig in een bejaardencomplex te 
+1 CONC Tolbert, gemeente Leek
+1 CONT Is begraven op de begraafplaats aan de Kerkstraat te Hoogkerk, bij haar 
+1 CONC reeds eerder overleden echtgenoot.
+1 CONT
+1 CONT Uit het huweleijk werden 4 kinderen, 1 zoon en drie dochters, geboren.
+0 @I108@ INDI
+1 NAME Geeske /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 15 NOV 1909
+2 PLAC Groningen
+1 FAMS @F36@
+1 FAMC @F33@
+1 NOTE @NI108@
+0 @NI108@ NOTE
+1 CONC Geeske Sluiter en jan Sloot hebben lange tijd gewoond aan de Veenweg 1a. 
+1 CONC Het gezin is omstreeks 19 50 naar Canada ge-emigreerd, waar ze nu nog 
+1 CONC inOntario woonachtig zijn. Het huwelijk bracht 7 of 8 kinderen voort, 
+1 CONC waarvan er twee jong zijn overleden.
+0 @I109@ INDI
+1 NAME Jan /Sloot/
+1 SEX M
+1 FAMS @F36@
+0 @I110@ INDI
+1 NAME Jan /Dijk/
+1 SEX M
+1 FAMS @F37@
+0 @I111@ INDI
+1 NAME Altina /van der Zwaag/
+1 SEX F
+1 BIRT
+2 DATE 2 APR 1905
+2 PLAC Achtkarspelen
+1 FAMS @F38@
+0 @I112@ INDI
+1 NAME Roelfke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 25 APR 1929
+2 PLAC Groningen
+1 FAMC @F38@
+1 NOTE @NI112@
+0 @NI112@ NOTE
+1 CONC Roelfke Sluiter bleef ongehuwd. Ze werkte in de damesmode bij de Fa 
+1 CONC Fokkens te Groningen.
+0 @I113@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 1 DEC 1934
+1 OCCU
+2 PLAC Politie-ambtenaar
+1 FAMS @F40@
+1 FAMC @F38@
+1 NOTE @NI113@
+0 @NI113@ NOTE
+1 CONC Andries Sluiter was werkzaam bij de Gemeentepolitie te Groningen. 
+0 @I114@ INDI
+1 NAME Anke /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 7 JAN 1940
+2 PLAC Groningen
+1 FAMS @F39@
+1 FAMC @F38@
+0 @I115@ INDI
+1 NAME Johannes Fransiscus /Lautenbach/
+1 SEX M
+1 FAMS @F39@
+0 @I116@ INDI
+1 NAME Klazina /Veenstra/
+1 SEX F
+1 BIRT
+2 DATE 5 OCT 1934
+2 PLAC Groningen
+1 FAMS @F40@
+0 @I117@ INDI
+1 NAME Hendrika Katarina /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1959
+2 PLAC Groningen
+1 FAMC @F40@
+1 NOTE @NI117@
+0 @NI117@ NOTE
+1 CONC Hendrika (Ria) Sluiter is na de lagere school en het gymnasium gaan 
+1 CONC studeren aan de R.U te Groningen. In februari 1984 be-eindigde ze de 
+1 CONC studie met het behalen van een graad Drs. in de Biologie.
+0 @I118@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 13 APR 1963
+2 PLAC Groningen
+1 FAMC @F40@
+1 NOTE @NI118@
+0 @NI118@ NOTE
+1 CONC Na de lagere school en de MAVO ging Jan naar de MTS en volgde de 
+1 CONC opleiding "weg en waterbouw".
+0 @I119@ INDI
+1 NAME Arnoldus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 1866
+1 DEAT
+2 DATE 10 OCT 1867
+1 FAMC @F30@
+0 @I120@ INDI
+1 NAME Jan Arnoldus /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 1 MAY 1839
+1 DEAT
+2 DATE 29 MAR 1840
+1 FAMC @F04@
+0 @I121@ INDI
+1 NAME Pieter Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1811
+1 FAMS @F45@
+1 FAMC @F05@
+0 @I122@ INDI
+1 NAME Thomas /van Huis?/
+1 SEX M
+1 BIRT
+2 DATE 19 AUG 1809
+1 DEAT
+2 DATE 22 MAY 1865
+1 FAMS @F42@
+1 NOTE @NI122@
+0 @NI122@ NOTE
+1 CONC Gegevens van grafsteen van Deitje Sluiter op de begraafplaats rond de 
+1 CONC N.H. kerk van Niekerk
+0 @I123@ INDI
+1 NAME Willem Jacobs /de Graaf/
+1 SEX M
+1 FAMS @F43@
+0 @I124@ INDI
+1 NAME Aaltje Jacobs /Rietema/
+1 SEX F
+1 FAMS @F45@
+0 @I125@ INDI
+1 NAME Rinze /van der Brug/
+1 SEX M
+1 BIRT
+2 PLAC Hallum
+1 FAMS @F46@
+0 @I126@ INDI
+1 NAME Jantjen /Hartzma/
+1 SEX F
+1 FAMS @F41@
+0 @I127@ INDI
+1 NAME Anna Margrita /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 1809
+1 DEAT
+2 DATE 25 AUG 1812
+1 FAMC @F41@
+0 @I128@ INDI
+1 NAME David Jans /Sluiter/
+1 SEX M
+1 FAMS @F47@
+1 FAMC @F41@
+0 @I129@ INDI
+1 NAME Jeltje Jelmers /Steenhuizen/
+1 SEX F
+1 FAMS @F47@
+0 @I130@ INDI
+1 NAME Jelmer /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1826
+1 FAMC @F47@
+0 @I131@ INDI
+1 NAME Janna Lambertus /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 31 MAY 1751
+2 PLAC Ezinge
+1 DEAT
+2 DATE 2 APR 1823
+2 PLAC Appingedam
+1 FAMS @F48@
+1 FAMC @F27@
+1 NOTE @NI131@
+0 @NI131@ NOTE
+1 CONC Overleden in het huis getekend No. 115 tweede dijk te Appingedam. Ze liet 
+1 CONC vier meerderjarige kinderen na.
+0 @I132@ INDI
+1 NAME Lodewijk Roelf /Reder/
+1 SEX M
+1 FAMS @F48@
+0 @I133@ INDI
+1 NAME Trijntje /Sluiter/
+1 SEX F
+1 BIRT
+2 DATE 4 JUN 1747
+1 FAMC @F27@
+0 @I134@ INDI
+1 NAME Isaak /Jannes/
+1 SEX M
+1 FAMS @F49@
+0 @I135@ INDI
+1 NAME Engel /Douwes/
+1 SEX F
+1 FAMS @F49@
+0 @I136@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 9 DEC 1904
+1 DEAT
+2 DATE 12 APR 1983
+2 PLAC Groningen
+1 FAMS @F51@
+1 FAMC @F50@
+0 @I137@ INDI
+1 NAME Aaltje /Drost/
+1 SEX F
+1 BIRT
+2 DATE 3 SEP 1911
+2 PLAC Achtkarspelen
+1 FAMS @F51@
+0 @I138@ INDI
+1 NAME Aldert /Sluiter/
+1 SEX M
+1 FAMS @F52@
+1 FAMC @F51@
+0 @I139@ INDI
+1 NAME Arnold /Sluiter/
+1 SEX M
+1 FAMC @F51@
+0 @I140@ INDI
+1 NAME Jan /Sluiter/
+1 SEX M
+1 FAMC @F52@
+0 @I141@ INDI
+1 NAME Boukje Cornelia /Zondervan/
+1 SEX F
+1 BIRT
+2 DATE 22 MAY 1874
+2 PLAC Leeuwaden
+1 DEAT
+2 DATE 13 MAR 1930
+2 PLAC Apeldoorn
+1 BURI
+2 PLAC Begraafplaats Soerenseweg 9526 - 03/0651
+1 FAMS @F54@
+1 FAMC @F53@
+0 @I142@ INDI
+1 NAME Jacob Reinder /van Amersfoort/
+1 SEX M
+1 BIRT
+2 DATE 25 MAR 1873
+1 DEAT
+2 DATE 7 JAN 1966
+2 PLAC Amersfoort
+1 BURI
+2 PLAC Begraafplaats Soerenseweg 9526 - 03/0651
+1 FAMS @F54@
+0 @I143@ INDI
+1 NAME Jeltje Maria /van Amersfoort/
+1 SEX F
+1 BIRT
+2 DATE 29 SEP 1896
+2 PLAC Apeldoorn
+1 FAMC @F54@
+0 @I144@ INDI
+1 NAME Gerrit Jan /van Amersfoort/
+1 SEX M
+1 BIRT
+2 DATE 8 JUN 1899
+1 FAMS @F55@
+1 FAMC @F54@
+0 @I145@ INDI
+1 NAME Cornelis /van Amersfoort/
+1 SEX M
+1 BIRT
+2 DATE 6 DEC 1903
+1 DEAT
+2 DATE 3 MAR 1960
+2 PLAC Apeldoorn
+1 FAMC @F54@
+1 NOTE @NI145@
+0 @NI145@ NOTE
+1 CONC Van beroep "wikkelaar". Had een werkplaatsje waar hij elektrische 
+1 CONC apparatuur repareerde en ook spoelen voor motoren e.d. wikkelde. Cornelis 
+1 CONC was enigszinds gehandikapt.
+0 @I146@ INDI
+1 NAME Gerritje Jantje /van Amersfoort/
+1 SEX F
+1 BIRT
+2 DATE 8 MAY 1898
+1 DEAT
+2 DATE 26 OCT 1919
+2 PLAC Apeldoorn
+1 BURI
+2 PLAC Begraafplaats Soerenseweg 9526 - 03/0651
+1 FAMC @F54@
+0 @I147@ INDI
+1 NAME Hendrika Willemina /Grefhorst/
+1 SEX F
+1 BIRT
+2 DATE 20 JAN 1904
+1 DEAT
+2 DATE 6 MAY 1958
+1 FAMS @F55@
+0 @I148@ INDI
+1 NAME Boukje Aaltje Cornelia /van Amersfoort/
+1 SEX F
+1 BIRT
+2 DATE 24 MAY 1934
+2 PLAC Apeldoorn
+1 DEAT
+2 DATE 8 AUG 2013
+2 PLAC Apeldoorn
+1 BURI
+2 PLAC Begraafplaats Soerenseweg 7514 - 010377
+1 FAMS @F56@
+1 FAMS @F57@
+1 FAMC @F55@
+0 @I149@ INDI
+1 NAME /Havers/
+1 SEX M
+1 FAMS @F56@
+0 @I150@ INDI
+1 NAME Gerrit Hendrik /Visser/
+1 SEX M
+1 FAMS @F57@
+0 @I151@ INDI
+1 NAME Lydia /Visser/
+1 SEX F
+1 FAMC @F57@
+0 @I152@ INDI
+1 NAME Jan /Visser/
+1 SEX M
+1 FAMC @F57@
+0 @I153@ INDI
+1 NAME Eelkje /Bloem/
+1 SEX F
+1 FAMS @F44@
+0 @I154@ INDI
+1 NAME Andries /Sluiter/
+1 SEX M
+1 BIRT
+2 DATE 22 DEC 1914
+1 FAMS @F58@
+1 FAMC @F44@
+1 NOTE @NI154@
+0 @NI154@ NOTE
+1 CONC Was toen hij trouwde bakker van beroep. Bij het overleiden van zijn zoon 
+1 CONC (1945) was hij opperwachtmeester/rechercheur bij de gemeentepolitie in 
+1 CONC Vries.
+0 @I155@ INDI
+1 NAME Marchien /Heukers/
+1 SEX F
+1 FAMS @F58@
+0 @I156@ INDI
+1 NAME Luutje /Sluiter/
+1 SEX M
+1 DEAT
+2 DATE 28 MAR 1945
+1 FAMC @F58@
+0 @F01@ FAM
+1 HUSB @I001@
+1 WIFE @I035@
+1 CHIL @I049@
+1 MARR
+2 DATE 16 DEC 1905
+2 PLAC Oldehove
+0 @F02@ FAM
+1 HUSB @I001@
+1 WIFE @I002@
+1 CHIL @I003@
+1 CHIL @I004@
+1 MARR
+2 DATE 15 MAY 1909
+2 PLAC Oldehove
+0 @F03@ FAM
+1 HUSB @I005@
+1 WIFE @I006@
+1 CHIL @I046@
+1 CHIL @I047@
+1 CHIL @I060@
+1 CHIL @I048@
+1 CHIL @I001@
+1 CHIL @I050@
+1 CHIL @I051@
+1 CHIL @I052@
+1 CHIL @I055@
+1 CHIL @I056@
+1 CHIL @I053@
+1 CHIL @I057@
+1 CHIL @I058@
+1 MARR
+2 DATE 22 MAY 1875
+2 PLAC Oldehove
+0 @F04@ FAM
+1 HUSB @I007@
+1 WIFE @I008@
+1 CHIL @I086@
+1 CHIL @I120@
+1 CHIL @I092@
+1 CHIL @I088@
+1 CHIL @I089@
+1 CHIL @I005@
+1 CHIL @I090@
+1 MARR
+2 DATE 7 MAY 1836
+2 PLAC Oldehove
+1 NOTE @NF04@
+0 @NF04@ NOTE
+1 CONC Als huwelijksdatum wordt ook wel genoemd: 28 januari 1836
+0 @F05@ FAM
+1 HUSB @I009@
+1 WIFE @I010@
+1 CHIL @I121@
+1 CHIL @I007@
+1 CHIL @I084@
+1 CHIL @I085@
+1 MARR
+2 DATE 13 MAR 1810
+2 PLAC Vierhuizen
+1 NOTE @NF05@
+0 @NF05@ NOTE
+1 CONC Als huwelijksdatum wordt ook wel de 6e van de bloeimaand (mei) 1810 
+1 CONC genoemd
+0 @F06@ FAM
+1 HUSB @I011@
+1 WIFE @I012@
+1 CHIL @I009@
+0 @F07@ FAM
+1 HUSB @I013@
+1 WIFE @I014@
+1 CHIL @I010@
+1 MARR
+2 DATE 13 JUN 1784
+2 PLAC Vierhuizen
+0 @F08@ FAM
+1 HUSB @I015@
+1 WIFE @I016@
+1 CHIL @I008@
+1 MARR
+2 DATE 14 NOV 1811
+2 PLAC Oldehove
+0 @F09@ FAM
+1 HUSB @I017@
+1 WIFE @I018@
+1 CHIL @I015@
+1 MARR
+2 DATE 13 APR 1766
+2 PLAC Mensingeweer
+0 @F10@ FAM
+1 HUSB @I019@
+1 WIFE @I020@
+1 CHIL @I016@
+1 MARR
+2 DATE 18 NOV 1781
+2 PLAC Oldehove
+0 @F11@ FAM
+1 HUSB @I021@
+1 WIFE @I022@
+1 CHIL @I006@
+1 MARR
+2 DATE 16 FEB 1852
+2 PLAC Noorddijk
+0 @F12@ FAM
+1 HUSB @I023@
+1 WIFE @I024@
+1 CHIL @I021@
+1 MARR
+2 DATE 10 OCT 1813
+2 PLAC Ten Boer
+0 @F13@ FAM
+1 HUSB @I025@
+1 WIFE @I026@
+1 CHIL @I023@
+1 MARR
+2 DATE 12 MAY 1788
+2 PLAC Ten Boer
+0 @F14@ FAM
+1 HUSB @I027@
+1 WIFE @I028@
+1 CHIL @I024@
+0 @F15@ FAM
+1 HUSB @I029@
+1 WIFE @I030@
+1 CHIL @I022@
+1 MARR
+2 DATE 3 APR 1814
+2 PLAC Groningen
+0 @F16@ FAM
+1 HUSB @I031@
+1 WIFE @I032@
+1 CHIL @I029@
+1 MARR
+2 DATE 17 OCT 1784
+2 PLAC Harkstede
+0 @F17@ FAM
+1 HUSB @I033@
+1 WIFE @I034@
+1 CHIL @I030@
+0 @F18@ FAM
+1 HUSB @I003@
+1 WIFE @I036@
+1 CHIL @I037@
+1 CHIL @I038@
+1 MARR
+2 DATE 27 DEC 1947
+0 @F19@ FAM
+1 HUSB @I038@
+1 WIFE @I039@
+0 @F20@ FAM
+1 HUSB @I040@
+1 WIFE @I004@
+1 CHIL @I041@
+1 CHIL @I042@
+1 CHIL @I043@
+1 CHIL @I044@
+1 CHIL @I045@
+0 @F21@ FAM
+1 HUSB @I053@
+1 WIFE @I054@
+1 CHIL @I068@
+1 MARR
+2 DATE 23 SEP 1925
+0 @F22@ FAM
+1 HUSB @I058@
+1 WIFE @I059@
+1 CHIL @I061@
+1 CHIL @I062@
+1 CHIL @I063@
+1 CHIL @I064@
+1 CHIL @I065@
+1 MARR
+2 DATE 16 JUN 1917
+0 @F23@ FAM
+1 HUSB @I058@
+1 WIFE @I066@
+1 CHIL @I067@
+1 MARR
+2 DATE 27 NOV 1945
+0 @F24@ FAM
+1 HUSB @I068@
+1 WIFE @I069@
+1 CHIL @I070@
+1 CHIL @I071@
+1 CHIL @I072@
+1 CHIL @I073@
+1 CHIL @I074@
+1 CHIL @I075@
+1 CHIL @I076@
+1 CHIL @I077@
+1 MARR
+2 DATE 28 APR 1945
+0 @F25@ FAM
+1 HUSB @I070@
+1 WIFE @I078@
+1 CHIL @I079@
+1 MARR
+2 DATE 15 DEC 1967
+0 @F26@ FAM
+1 HUSB @I079@
+1 WIFE @I080@
+1 MARR
+2 DATE 8 NOV 1996
+0 @F27@ FAM
+1 HUSB @I081@
+1 WIFE @I082@
+1 CHIL @I011@
+1 CHIL @I133@
+1 CHIL @I131@
+1 CHIL @I083@
+0 @F28@ FAM
+1 HUSB @I087@
+1 WIFE @I086@
+0 @F29@ FAM
+1 HUSB @I091@
+1 WIFE @I089@
+1 MARR
+2 DATE 25 MAR 1869
+0 @F30@ FAM
+1 HUSB @I092@
+1 WIFE @I093@
+1 CHIL @I119@
+1 CHIL @I094@
+1 CHIL @I095@
+1 CHIL @I096@
+1 CHIL @I097@
+1 CHIL @I098@
+1 MARR
+2 DATE 15 MAY 1866
+0 @F31@ FAM
+1 HUSB @I094@
+1 WIFE @I099@
+0 @F32@ FAM
+1 HUSB @I100@
+1 WIFE @I096@
+1 MARR
+2 DATE 30 NOV 1892
+2 PLAC Oldehove
+0 @F33@ FAM
+1 HUSB @I098@
+1 WIFE @I101@
+1 CHIL @I106@
+1 CHIL @I107@
+1 CHIL @I108@
+1 MARR
+2 DATE 16 JUL 1903
+2 PLAC Groningen
+0 @F34@ FAM
+1 HUSB @I098@
+1 WIFE @I102@
+1 CHIL @I103@
+1 CHIL @I104@
+1 MARR
+2 DATE 10 OCT 1912
+2 PLAC Groningen
+0 @F35@ FAM
+1 HUSB @I104@
+1 WIFE @I105@
+0 @F36@ FAM
+1 HUSB @I109@
+1 WIFE @I108@
+0 @F37@ FAM
+1 HUSB @I110@
+1 WIFE @I107@
+0 @F38@ FAM
+1 HUSB @I106@
+1 WIFE @I111@
+1 CHIL @I112@
+1 CHIL @I113@
+1 CHIL @I114@
+1 MARR
+2 DATE 24 MAY 1928
+0 @F39@ FAM
+1 HUSB @I115@
+1 WIFE @I114@
+0 @F40@ FAM
+1 HUSB @I113@
+1 WIFE @I116@
+1 CHIL @I117@
+1 CHIL @I118@
+0 @F41@ FAM
+1 HUSB @I083@
+1 WIFE @I126@
+1 CHIL @I127@
+1 CHIL @I128@
+1 MARR
+2 DATE JAN 1792
+2 PLAC Zuidhorn
+0 @F42@ FAM
+1 HUSB @I122@
+1 WIFE @I085@
+0 @F43@ FAM
+1 HUSB @I123@
+1 WIFE @I084@
+1 MARR
+2 DATE 24 FEB 1842
+2 PLAC Leens
+0 @F44@ FAM
+1 HUSB @I052@
+1 WIFE @I153@
+1 CHIL @I154@
+1 MARR
+2 DATE 21 NOV 1914
+2 PLAC Leek
+0 @F45@ FAM
+1 HUSB @I121@
+1 WIFE @I124@
+1 MARR
+2 DATE 16 MAY 1840
+2 PLAC Leens
+0 @F46@ FAM
+1 HUSB @I125@
+1 WIFE @I088@
+1 MARR
+2 DATE 15 MAY 1866
+2 PLAC Oldehove
+0 @F47@ FAM
+1 HUSB @I128@
+1 WIFE @I129@
+1 CHIL @I130@
+1 MARR
+2 DATE 9 JAN 1826
+2 PLAC Grijpskerk
+0 @F48@ FAM
+1 HUSB @I132@
+1 WIFE @I131@
+0 @F49@ FAM
+1 HUSB @I134@
+1 WIFE @I135@
+1 CHIL @I082@
+0 @F50@ FAM
+1 WIFE @I095@
+1 CHIL @I136@
+0 @F51@ FAM
+1 HUSB @I136@
+1 WIFE @I137@
+1 CHIL @I138@
+1 CHIL @I139@
+0 @F52@ FAM
+1 HUSB @I138@
+1 CHIL @I140@
+0 @F53@ FAM
+1 CHIL @I035@
+1 CHIL @I141@
+0 @F54@ FAM
+1 HUSB @I142@
+1 WIFE @I141@
+1 CHIL @I143@
+1 CHIL @I144@
+1 CHIL @I145@
+1 CHIL @I146@
+0 @F55@ FAM
+1 HUSB @I144@
+1 WIFE @I147@
+1 CHIL @I148@
+1 MARR
+2 PLAC Apeldoorn
+1 NOTE @NF55@
+0 @NF55@ NOTE
+1 CONC Op het moment van overlijden van Henrike was ze gescheiden van Gerrit Jan.
+0 @F56@ FAM
+1 HUSB @I149@
+1 WIFE @I148@
+0 @F57@ FAM
+1 HUSB @I150@
+1 WIFE @I148@
+1 CHIL @I151@
+1 CHIL @I152@
+0 @F58@ FAM
+1 HUSB @I154@
+1 WIFE @I155@
+1 CHIL @I156@
+1 MARR
+2 DATE 30 JAN 1937
+2 PLAC Vries
+0 TRLR
